@@ -204,39 +204,14 @@ export function MagneticButton({
   href,
   children,
   className = "",
-  strength = 0.35,
 }: {
   href: string
   children: ReactNode
   className?: string
   strength?: number
 }) {
-  const ref = useRef<HTMLAnchorElement | null>(null)
-
-  function handleMove(e: React.MouseEvent<HTMLAnchorElement>) {
-    const el = ref.current
-    if (!el) return
-    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return
-    const rect = el.getBoundingClientRect()
-    const x = (e.clientX - rect.left - rect.width / 2) * strength
-    const y = (e.clientY - rect.top - rect.height / 2) * strength
-    el.style.transform = `translate(${x}px, ${y}px)`
-  }
-
-  function handleLeave() {
-    const el = ref.current
-    if (el) el.style.transform = "translate(0px, 0px)"
-  }
-
   return (
-    <a
-      ref={ref}
-      href={href}
-      onMouseMove={handleMove}
-      onMouseLeave={handleLeave}
-      className={className}
-      style={{ transition: "transform 0.35s cubic-bezier(0.16,1,0.3,1)" }}
-    >
+    <a href={href} className={`transition-colors ${className}`}>
       {children}
     </a>
   )
@@ -249,42 +224,12 @@ export function MagneticButton({
 export function TiltCard({
   children,
   className = "",
-  max = 7,
 }: {
   children: ReactNode
   className?: string
   max?: number
 }) {
-  const ref = useRef<HTMLDivElement | null>(null)
-
-  function handleMove(e: React.MouseEvent<HTMLDivElement>) {
-    const el = ref.current
-    if (!el) return
-    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return
-    const rect = el.getBoundingClientRect()
-    const px = (e.clientX - rect.left) / rect.width - 0.5
-    const py = (e.clientY - rect.top) / rect.height - 0.5
-    el.style.transform = `perspective(900px) rotateX(${(-py * max).toFixed(2)}deg) rotateY(${(px * max).toFixed(2)}deg) translateY(-6px)`
-  }
-
-  function handleLeave() {
-    const el = ref.current
-    if (el)
-      el.style.transform =
-        "perspective(900px) rotateX(0deg) rotateY(0deg) translateY(0px)"
-  }
-
-  return (
-    <div
-      ref={ref}
-      onMouseMove={handleMove}
-      onMouseLeave={handleLeave}
-      className={className}
-      style={{ transition: "transform 0.4s cubic-bezier(0.16,1,0.3,1)" }}
-    >
-      {children}
-    </div>
-  )
+  return <div className={className}>{children}</div>
 }
 
 /* ────────────────────────────────────────────────

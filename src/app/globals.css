@@ -379,3 +379,10 @@ html.lenis body { height: auto; }
   .animate-marquee { animation: none; }
   [class*="bk-smoke"] { animation: none !important; opacity: 0.18 !important; }
 }
+
+/* Calm motion: short opacity fades only, no slides, tilts, floats or shimmer */
+.reveal, .reveal-left, .reveal-right, .reveal-scale, .reveal-clip { transform: none !important; clip-path: none !important; transition: opacity .45s ease-out !important; }
+.lift-card { transition: border-color .2s ease !important; }
+.lift-card:hover { transform: none !important; box-shadow: none !important; border-color: var(--color-accent, #c9a227) !important; }
+.zoom-frame:hover img { transform: scale(1.02) !important; }
+.float-bob, .sheen-text, .drift { animation: none !important; }
