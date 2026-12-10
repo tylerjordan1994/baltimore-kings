@@ -16,12 +16,12 @@ web
 The public marketing site recruits and screens players, explains what being a King means (commitment, costs, expectations, pathway), and routes people into the apply flow and the member app. Success: more committed applicants, fewer "when/where/how much" messages to the owner, and players who see a path from development to the top teams.
 
 ## Positioning
-A Baltimore club with a real ladder: development, Kings 2, Futsal Kings 1 (Pro-SA League 1 Futsal), up to the Salisbury Steaks in MASL2. Players have moved on to national team camp and MASL2 signings.
+A Baltimore club with a real ladder: development, Kings 2, Futsal Kings 1 (Pro-SA League 1 Futsal), up to the Salisbury Steaks (PRO-SA Indoor Soccer League, home games at GOALS Baltimore, Jan to Apr 2027). Players have moved on to a national team camp and an MASL2 signing elsewhere.
 
 ## Operating Context
 - Instagram is the main front door; the DM bot sends prospects to the apply page.
 - The club runs on Heja for RSVPs and chat. Training venues include GOALS Baltimore (Catonsville) and Benfield Sports (Millersville).
-- MASL3 is cancelled for 2026-27, so there is no Kings arena season this year. The site's MASL3 team page needs a decision.
+- MASL3 folded and the Steaks left MASL2 for 2026-27. The club's arena team, the Steaks, now plays in the PRO-SA Indoor Soccer League, which the owner runs. Never mention the MASL2 dispute in public copy.
 
 ## Capabilities and Constraints
 - Next.js 16 on Vercel, basePath `/project/football-team`, Supabase backend (currently paused, so roster, schedule and sponsors render empty).

@@ -44,10 +44,10 @@ const PROGRAMS = [
   },
   {
     href: "/teams/salisbury-steaks",
-    league: "Major Arena Soccer League 2",
+    league: "PRO-SA Indoor Soccer League",
     name: "Salisbury Steaks",
     photo: `${BP}/photos/player-arena.jpg`,
-    copy: "The club's MASL2 side and the top of the arena pathway — drawn from across the Kings squads.",
+    copy: "The club's arena side and the top of the pathway, playing home games at GOALS Baltimore, drawn from across the Kings squads.",
     feature: false,
   },
 ]
@@ -158,7 +158,7 @@ export default async function HomePage() {
           <Reveal variant="up" delay={260}>
             <p className="mt-7 max-w-xl text-base leading-relaxed text-paper/80 sm:text-lg">
               Year-round futsal in Pro-SA League 1, with a real path up to the
-              Salisbury Steaks in MASL2. Built in Baltimore since 2015.
+              Salisbury Steaks in arena soccer. Built in Baltimore since 2015.
             </p>
           </Reveal>
 
@@ -329,7 +329,7 @@ export default async function HomePage() {
             <Reveal variant="up" delay={200}>
               <p className="max-w-xs text-sm leading-relaxed text-muted-foreground">
                 Every player has a route forward, from Kings 2 to the first
-                team and up to the Steaks in MASL2.
+                team and up to the Salisbury Steaks.
               </p>
             </Reveal>
           </div>
@@ -461,7 +461,7 @@ export default async function HomePage() {
                 <p className="mt-6 text-base leading-relaxed text-muted-foreground">
                   The Baltimore Kings run serious futsal in a city that
                   deserves it. Founded in 2015, the club fields two Pro-SA
-                  League 1 Futsal sides and owns the Salisbury Steaks in MASL2,
+                  League 1 Futsal sides and the Salisbury Steaks arena team,
                   so players have a real route from local courts to the
                   professional indoor game.
                 </p>
@@ -476,8 +476,8 @@ export default async function HomePage() {
                   },
                   {
                     icon: Zap,
-                    title: "MASL2",
-                    body: "The Salisbury Steaks: the club's pro arena side.",
+                    title: "Arena",
+                    body: "The Salisbury Steaks in the PRO-SA Indoor Soccer League.",
                   },
                   {
                     icon: Users,
