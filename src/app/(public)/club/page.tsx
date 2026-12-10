@@ -1,34 +1,40 @@
 import type { Metadata } from "next"
 import Link from "next/link"
-import { ArrowRight, MapPin, Calendar, Trophy, Shield } from "lucide-react"
+import { ArrowRight, MapPin } from "lucide-react"
 
 // basePath handled by next.config.ts
 
 export const metadata: Metadata = {
   title: "About the Club | Baltimore Kings",
   description:
-    "Baltimore Kings is a futsal-first club in Baltimore, founded in 2012. Competing in Pro-SA League 1 Futsal and MASL3 arena soccer, affiliated with the Salisbury Steaks.",
+    "Baltimore Kings is a futsal club in Baltimore, founded in 2015. Kings 1 and Kings 2 play in Pro-SA League 1 Futsal. The Salisbury Steaks play arena soccer in the PRO-SA Indoor Soccer League.",
 }
 
 const stats = [
-  { value: "2012", label: "Founded" },
-  { value: "3", label: "Competitive Teams" },
-  { value: "League 1", label: "Futsal Division" },
-  { value: "MASL3", label: "Arena Division" },
+  { value: "2015", label: "Founded" },
+  { value: "3", label: "Teams" },
+  { value: "L1F", label: "Futsal league" },
+  { value: "2026", label: "L1F champions" },
 ]
 
 const venues = [
   {
-    name: "Benfield Sports",
-    role: "Futsal home court & training",
+    name: "Benfield Sportscenter",
+    role: "Futsal",
     address: "1031 Benfield Blvd, Millersville, MD 21108",
     icon: "court",
   },
   {
     name: "GOALS Baltimore",
-    role: "MASL3 home arena",
+    role: "Futsal and arena",
     address: "6159 Edmondson Ave, Catonsville, MD 21228",
     icon: "arena",
+  },
+  {
+    name: "The Court",
+    role: "Training",
+    address: "98 Industry Ln, Forest Hill, MD 21050",
+    icon: "court",
   },
 ]
 
@@ -36,20 +42,20 @@ const teams = [
   {
     name: "Futsal Kings 1",
     description:
-      "Our flagship futsal squad competes at the highest level of League 1 Futsal in the Mid-Atlantic region — fast, technical, tactically demanding.",
+      "Pro-SA League 1 Futsal. 2026 L1F champions.",
     href: "/teams/futsal-kings-1",
   },
   {
     name: "Futsal Kings 2",
     description:
-      "The development side that bridges the gap between aspiring players and our first squad. Competitive season play with an eye on promotion.",
+      "Pro-SA League 1 Futsal. Most new players start here.",
     href: "/teams/futsal-kings-2",
   },
   {
-    name: "MASL3 Arena Soccer",
+    name: "Salisbury Steaks",
     description:
-      "Baltimore Kings in the Major Arena Soccer League 3 — indoor arena soccer with boards, bigger court, and a direct pathway to MASL2 via the Salisbury Steaks.",
-    href: "/teams/masl3",
+      "The club's arena team, in the PRO-SA Indoor Soccer League. Home games at GOALS Baltimore.",
+    href: "/teams/salisbury-steaks",
   },
 ]
 
@@ -63,15 +69,15 @@ export default function ClubAboutPage() {
           alt="Baltimore Kings futsal team"
           className="absolute inset-0 h-full w-full object-cover opacity-30"
         />
-        <div className="relative mx-auto max-w-7xl px-4 py-28 sm:px-6 sm:py-36 lg:px-8">
+        <div className="relative mx-auto max-w-[1776px] px-4 py-28 sm:px-6 sm:py-36 lg:px-8">
           <p className="mb-4 font-heading text-xs font-semibold uppercase tracking-widest text-accent">
-            Baltimore, Maryland · Est. 2012
+            Baltimore, Maryland. Founded 2015
           </p>
           <h1 className="font-heading text-4xl font-bold tracking-tight text-white sm:text-5xl lg:text-6xl">
-            Futsal-first.<br className="hidden sm:block" /> Baltimore built.
+            About the club
           </h1>
           <p className="mt-6 max-w-2xl text-lg text-white/80">
-            The Baltimore Kings are a competitive futsal and arena soccer club rooted in the belief that the small-sided game produces better players, smarter teams, and a higher level of competition. We've been doing this since 2012.
+            The Baltimore Kings are a futsal and arena soccer club in Baltimore. We started in 2015.
           </p>
           <div className="mt-8 flex flex-wrap gap-4">
             <Link
@@ -85,7 +91,7 @@ export default function ClubAboutPage() {
               href="/club/affiliations"
               className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-6 py-3 font-heading text-sm font-semibold text-white backdrop-blur-sm transition-colors hover:bg-white/20"
             >
-              Our Affiliations
+              Leagues
             </Link>
           </div>
         </div>
@@ -93,7 +99,7 @@ export default function ClubAboutPage() {
 
       {/* Stats bar */}
       <section className="border-b border-border bg-brand">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div className="mx-auto max-w-[1776px] px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-2 gap-px sm:grid-cols-4">
             {stats.map((stat) => (
               <div key={stat.label} className="px-6 py-8 text-center">
@@ -111,23 +117,20 @@ export default function ClubAboutPage() {
 
       {/* Mission / Identity */}
       <section className="bg-paper py-20 sm:py-24">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div className="mx-auto max-w-[1776px] px-4 sm:px-6 lg:px-8">
           <div className="grid gap-12 lg:grid-cols-2 lg:items-center">
             <div>
               <p className="font-heading text-xs font-semibold uppercase tracking-widest text-accent">
-                Our Mission
+                What we do
               </p>
               <h2 className="mt-3 font-heading text-3xl font-bold tracking-tight text-ink sm:text-4xl">
-                Competition at every level. Development at every stage.
+                Adult futsal and arena soccer
               </h2>
               <p className="mt-5 text-base leading-relaxed text-muted-foreground">
-                The Baltimore Kings exist to provide serious adult players with a genuine competitive environment — structured seasons, professional-level coaching, and a clear pathway from recreational play to professional indoor soccer.
+                Kings 1 and Kings 2 play in Pro-SA League 1 Futsal. The Salisbury Steaks are our arena team in the PRO-SA Indoor Soccer League.
               </p>
               <p className="mt-4 text-base leading-relaxed text-muted-foreground">
-                We are not a recreational league. We are not a pick-up group. We are a club built around the idea that futsal makes you a better player, and that Baltimore deserves a team worth competing for.
-              </p>
-              <p className="mt-4 text-base leading-relaxed text-muted-foreground">
-                As founding members of the Pro Soccer Alliance and League 1 Futsal, we helped build the framework for competitive adult indoor soccer in the United States. That's not something we wear lightly — it means we hold ourselves to a higher standard in everything we do.
+                Players split the court rental. RSVPs and team chat run on Heja.
               </p>
             </div>
             <div className="relative overflow-hidden rounded-2xl">
@@ -143,7 +146,7 @@ export default function ClubAboutPage() {
 
       {/* History */}
       <section className="border-t border-border bg-white py-20 sm:py-24">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div className="mx-auto max-w-[1776px] px-4 sm:px-6 lg:px-8">
           <div className="grid gap-12 lg:grid-cols-2 lg:items-center">
             <div className="order-2 lg:order-1 overflow-hidden rounded-2xl">
               <img
@@ -157,105 +160,27 @@ export default function ClubAboutPage() {
                 History
               </p>
               <h2 className="mt-3 font-heading text-3xl font-bold tracking-tight text-ink sm:text-4xl">
-                Built from the ground up since 2012
+                Since 2015
               </h2>
               <p className="mt-5 text-base leading-relaxed text-muted-foreground">
-                The Baltimore Kings were founded in 2012 with a simple purpose: give competitive soccer players in Baltimore a real club to represent. Not just an adult league, but a genuine organization with coaching, structure, and ambition.
+                The Baltimore Kings started in Baltimore in 2015.
               </p>
               <p className="mt-4 text-base leading-relaxed text-muted-foreground">
-                From those early days, the Kings grew alongside the development of organized futsal in the region. When the Pro Soccer Alliance launched League 1 Futsal, Baltimore Kings were founding members — one of a small group of clubs that believed American futsal deserved a professional structure.
+                In 2026 Kings 1 won the L1F title at 10-0-1. We beat Fuego FC 5-1 in the final at Benfield Sportscenter. Gavin Boyer was invited to U.S. Futsal Men&apos;s National Team camp.
               </p>
-              <p className="mt-4 text-base leading-relaxed text-muted-foreground">
-                The club added MASL3 arena soccer to its program, expanding the Kings' reach and connecting players to the broader ladder of American indoor soccer — including a direct affiliation with the Salisbury Steaks in MASL2.
-              </p>
-              <div className="mt-8 grid grid-cols-2 gap-4">
-                <div className="rounded-xl border border-border bg-paper p-4">
-                  <Calendar className="h-5 w-5 text-accent" />
-                  <p className="mt-2 font-heading text-sm font-semibold text-ink">Founded 2012</p>
-                  <p className="mt-1 text-xs text-muted-foreground">Over a decade of competitive futsal in Baltimore</p>
-                </div>
-                <div className="rounded-xl border border-border bg-paper p-4">
-                  <Trophy className="h-5 w-5 text-accent" />
-                  <p className="mt-2 font-heading text-sm font-semibold text-ink">MASL3 Playoff Hosts</p>
-                  <p className="mt-1 text-xs text-muted-foreground">Hosted MASL3 playoffs in March 2025</p>
-                </div>
-              </div>
             </div>
-          </div>
-        </div>
-      </section>
-
-      {/* What makes us different */}
-      <section className="bg-paper py-20 sm:py-24">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="text-center">
-            <p className="font-heading text-xs font-semibold uppercase tracking-widest text-accent">
-              Why Kings
-            </p>
-            <h2 className="mt-3 font-heading text-3xl font-bold tracking-tight text-ink sm:text-4xl">
-              What makes this club different
-            </h2>
-            <p className="mx-auto mt-4 max-w-2xl text-muted-foreground">
-              There are adult leagues across Baltimore. There are pick-up nights. There are teams that play and call it a club. Here's what we are that they aren't.
-            </p>
-          </div>
-
-          <div className="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-            {[
-              {
-                icon: <Shield className="h-5 w-5 text-accent" />,
-                title: "Futsal-First Identity",
-                body: "Futsal is not a training exercise. It is our primary game. The technical demands, the tactical education, and the identity of this club are built on the small-sided game.",
-              },
-              {
-                icon: <Trophy className="h-5 w-5 text-accent" />,
-                title: "Pro-SA Founding Club",
-                body: "We co-founded the Pro Soccer Alliance to create legitimate, sanctioned competition for adult indoor soccer. League 1 Futsal is the result — and we helped build it.",
-              },
-              {
-                icon: <ArrowRight className="h-5 w-5 text-accent" />,
-                title: "A Real Pathway",
-                body: "MASL3 connects to MASL2 through our affiliation with the Salisbury Steaks. Players who earn it can move up. This is a ladder, not a dead end.",
-              },
-              {
-                icon: <Calendar className="h-5 w-5 text-accent" />,
-                title: "Structured Seasons",
-                body: "We run organized seasons with schedules, standings, and playoffs. Coaches have development plans. Every training session has a tactical objective.",
-              },
-              {
-                icon: <MapPin className="h-5 w-5 text-accent" />,
-                title: "Purpose-Built Venues",
-                body: "Benfield Sports for futsal. GOALS Baltimore for arena. Both facilities are purpose-built for the sport — no gymnasiums, no compromises.",
-              },
-              {
-                icon: <Shield className="h-5 w-5 text-accent" />,
-                title: "Salisbury Steaks Affiliation",
-                body: "Our MASL2 affiliate keeps a direct eye on Kings players. Top performers have a defined path to professional-level arena soccer.",
-              },
-            ].map((item) => (
-              <div
-                key={item.title}
-                className="rounded-xl border border-border bg-white p-6 transition-all hover:border-accent/30"
-              >
-                <div className="flex h-10 w-10 items-center justify-center rounded-full bg-accent/10">
-                  {item.icon}
-                </div>
-                <h3 className="mt-4 font-heading text-base font-semibold text-ink">{item.title}</h3>
-                <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{item.body}</p>
-              </div>
-            ))}
           </div>
         </div>
       </section>
 
       {/* Teams */}
       <section className="border-t border-border bg-white py-20 sm:py-24">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div className="mx-auto max-w-[1776px] px-4 sm:px-6 lg:px-8">
           <p className="font-heading text-xs font-semibold uppercase tracking-widest text-accent">
             The Teams
           </p>
           <h2 className="mt-3 font-heading text-3xl font-bold tracking-tight text-ink sm:text-4xl">
-            Three squads. One club.
+            Our teams
           </h2>
           <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {teams.map((team) => (
@@ -282,18 +207,15 @@ export default function ClubAboutPage() {
 
       {/* Venues / Where we play */}
       <section className="bg-paper py-20 sm:py-24">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div className="mx-auto max-w-[1776px] px-4 sm:px-6 lg:px-8">
           <div className="grid gap-12 lg:grid-cols-2 lg:items-center">
             <div>
               <p className="font-heading text-xs font-semibold uppercase tracking-widest text-accent">
                 Where We Play
               </p>
               <h2 className="mt-3 font-heading text-3xl font-bold tracking-tight text-ink sm:text-4xl">
-                Two venues built for the game
+                Venues
               </h2>
-              <p className="mt-5 text-base leading-relaxed text-muted-foreground">
-                The Kings don't share gym space with a volleyball league. Both of our home facilities are designed for indoor soccer — dedicated surfaces, proper dimensions, and a game-day atmosphere.
-              </p>
               <div className="mt-8 space-y-5">
                 {venues.map((venue) => (
                   <div
@@ -334,12 +256,12 @@ export default function ClubAboutPage() {
 
       {/* CTA */}
       <section className="border-t border-border bg-brand py-20">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 text-center">
+        <div className="mx-auto max-w-[1776px] px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="font-heading text-3xl font-bold tracking-tight text-white sm:text-4xl">
-            Ready to play at this level?
+            Try out
           </h2>
           <p className="mx-auto mt-4 max-w-xl text-white/80">
-            Fill out the trial application and a coach will review it personally. We take every submission seriously.
+            Fill out the application and we will get back to you.
           </p>
           <div className="mt-8 flex flex-wrap justify-center gap-4">
             <Link
@@ -353,7 +275,7 @@ export default function ClubAboutPage() {
               href="/club/affiliations"
               className="inline-flex items-center gap-2 rounded-full border border-white/20 px-8 py-4 font-heading text-base font-semibold text-white transition-colors hover:bg-white/10"
             >
-              View Affiliations
+              Leagues
             </Link>
           </div>
         </div>

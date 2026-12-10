@@ -3,7 +3,7 @@ import { createClient } from "@/lib/supabase/server"
 
 export const metadata: Metadata = {
   title: "Alumni | Baltimore Kings",
-  description: "Where Kings players go. Alumni who have moved up through the pathway.",
+  description: "Former Baltimore Kings players.",
 }
 
 export default async function AlumniPage() {
@@ -20,18 +20,18 @@ export default async function AlumniPage() {
   return (
     <>
       <section className="bg-paper py-24 sm:py-32">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div className="mx-auto max-w-[1776px] px-4 sm:px-6 lg:px-8">
           <h1 className="font-heading text-4xl font-bold tracking-tight text-ink sm:text-5xl">
-            Where Kings Go
+            Alumni
           </h1>
           <p className="mt-4 max-w-2xl text-lg text-muted-foreground">
-            Players who came through the system and moved up.
+            Former Kings players.
           </p>
         </div>
       </section>
 
       <section className="bg-paper pb-24">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div className="mx-auto max-w-[1776px] px-4 sm:px-6 lg:px-8">
           {hasAlumni ? (
             <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
               {alumni.map((person: any) => (
@@ -66,7 +66,7 @@ export default async function AlumniPage() {
           ) : (
             <div className="rounded-xl border border-border bg-white p-8 text-center">
               <p className="text-sm text-muted-foreground italic">
-                [NEEDS CONTENT] - Alumni profiles to be added
+                No alumni profiles yet.
               </p>
             </div>
           )}

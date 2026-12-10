@@ -55,7 +55,7 @@ const SQUADS: Record<
   "futsal-kings-1": { name: "Futsal Kings 1", color: "#1B2A4A", sport: "futsal" },
   "futsal-kings-2": { name: "Futsal Kings 2", color: "#C9A94E", sport: "futsal" },
   "salisbury-steaks": { name: "Salisbury Steaks", color: "#B91C1C", sport: "arena" },
-  "kings-masl3": { name: "Kings MASL3", color: "#047857", sport: "arena" },
+  "kings-masl3": { name: "Kings Arena", color: "#047857", sport: "arena" },
 }
 
 const KIND_LABELS: Record<EventKind, string> = {
@@ -597,7 +597,7 @@ function EventRow({ event, squads }: { event: ScheduleEvent; squads: Squad[] }) 
         <div className="mt-1 flex flex-wrap gap-x-4 gap-y-1 text-sm text-muted-foreground">
           <span>
             {fmtTime(event.starts_at)}
-            {event.ends_at && <>{" – "}{fmtTime(event.ends_at)}</>}
+            {event.ends_at && <>{" - "}{fmtTime(event.ends_at)}</>}
           </span>
           {event.location && (
             <span className="inline-flex items-center gap-1">
@@ -918,7 +918,7 @@ function EventPopover({
             day: "numeric",
           })}{" "}
           · {fmtTime(event.starts_at)}
-          {event.ends_at && <>{" – "}{fmtTime(event.ends_at)}</>}
+          {event.ends_at && <>{" - "}{fmtTime(event.ends_at)}</>}
         </p>
 
         {event.location && (

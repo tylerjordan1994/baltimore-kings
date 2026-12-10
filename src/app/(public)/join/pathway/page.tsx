@@ -2,85 +2,42 @@ import type { Metadata } from "next"
 
 export const metadata: Metadata = {
   title: "The Pathway | Baltimore Kings",
-  description: "Two ladders from development to professional indoor soccer. Futsal and arena, connected by the same club.",
+  description: "How players move up at the Baltimore Kings: Kings 2, then Kings 1, then the Salisbury Steaks.",
 }
 
 export default function PathwayPage() {
   return (
     <>
       <section className="bg-paper py-24 sm:py-32">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div className="mx-auto max-w-[1776px] px-4 sm:px-6 lg:px-8">
           <h1 className="font-heading text-4xl font-bold tracking-tight text-ink sm:text-5xl">
-            The Pathway
+            Pathway
           </h1>
           <p className="mt-4 max-w-2xl text-lg text-muted-foreground">
-            Two ladders. One system. Development to professional, in both futsal and arena soccer.
+            Level, attendance and paying your share decide minutes. Level comes first.
           </p>
         </div>
       </section>
 
       <section className="bg-paper pb-24">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="grid gap-12 lg:grid-cols-2">
-            {/* Futsal Ladder */}
-            <div>
-              <h2 className="mb-8 text-xs font-semibold uppercase tracking-wider text-brand">
-                Futsal Ladder
-              </h2>
-              <div className="relative space-y-4 pl-6">
-                {/* Vertical line */}
-                <div className="absolute left-[11px] top-4 bottom-4 w-px bg-border" />
-
-                <PathwayStep
-                  label="Kings 1 & Kings 2 (League 1 Futsal)"
-                  description="Both Kings squads compete in Pro-SA League 1 Futsal — the top division of US futsal. Same level, two sides."
-                  active
-                />
-                <PathwayStep
-                  label="Regional & National Championships"
-                  description="Compete for regional and national futsal titles."
-                  active={false}
-                />
-                <PathwayStep
-                  label="International Call-ups"
-                  description="The best players earn looks at the international futsal stage."
-                  active={false}
-                />
-              </div>
-            </div>
-
-            {/* Arena Ladder */}
-            <div>
-              <h2 className="mb-8 text-xs font-semibold uppercase tracking-wider text-brand">
-                Arena Ladder
-              </h2>
-              <div className="relative space-y-4 pl-6">
-                <div className="absolute left-[11px] top-4 bottom-4 w-px bg-border" />
-
-                <PathwayStep
-                  label="Kings (MASL3)"
-                  description="The club's MASL3 side — one Kings group drawn from both Kings 1 and Kings 2. There is no separate Kings 2 arena team."
-                  active
-                />
-                <PathwayStep
-                  label="Salisbury Steaks (MASL2)"
-                  description="The club's MASL2 squad — part of the club, not an affiliate. Kings players who earn it move up."
-                  active
-                />
-                <PathwayStep
-                  label="Baltimore Blast (MASL1)"
-                  description="Top-flight professional arena soccer. The Blast has scouted from this club before."
-                  active={false}
-                />
-              </div>
-            </div>
-          </div>
-
-          {/* Alumni proof points placeholder */}
-          <div className="mt-16 rounded-xl border border-border bg-white p-8">
-            <p className="text-sm text-muted-foreground italic">
-              [NEEDS CONTENT] - Alumni proof points to be added
-            </p>
+        <div className="mx-auto max-w-[1776px] px-4 sm:px-6 lg:px-8">
+          <div className="relative max-w-2xl space-y-4 pl-6">
+            <div className="absolute left-[11px] top-4 bottom-4 w-px bg-border" />
+            <PathwayStep
+              label="Kings 2"
+              description="Pro-SA League 1 Futsal. Most new players start here."
+              active
+            />
+            <PathwayStep
+              label="Kings 1"
+              description="Pro-SA League 1 Futsal. 2026 L1F champions."
+              active
+            />
+            <PathwayStep
+              label="Salisbury Steaks"
+              description="The club's arena team, in the PRO-SA Indoor Soccer League."
+              active
+            />
           </div>
         </div>
       </section>

@@ -49,7 +49,7 @@ export async function generateMetadata({
     title: `${profile.full_name} | Baltimore Kings`,
     description:
       profile.bio?.slice(0, 155) ||
-      `${profile.full_name} — Baltimore Kings player profile.`,
+      `${profile.full_name}, Baltimore Kings player profile.`,
   }
 }
 
@@ -75,13 +75,13 @@ export default async function PlayerBioPage({
   const teamTags = Array.from(tags)
 
   const facts: { label: string; value: string }[] = [
-    { label: "Age", value: age != null ? `${age} years old` : "—" },
+    { label: "Age", value: age != null ? `${age} years old` : "N/A" },
     { label: "Date of Birth", value: formatDate(profile.date_of_birth) },
-    { label: "Primary Position", value: profile.position_primary || "—" },
-    { label: "Secondary Position", value: profile.position_secondary || "—" },
+    { label: "Primary Position", value: profile.position_primary || "N/A" },
+    { label: "Secondary Position", value: profile.position_secondary || "N/A" },
     {
       label: "Years in Club",
-      value: profile.years_in_club != null ? String(profile.years_in_club) : "—",
+      value: profile.years_in_club != null ? String(profile.years_in_club) : "N/A",
     },
     { label: "Status", value: profile.status },
   ]
@@ -90,7 +90,7 @@ export default async function PlayerBioPage({
     <>
       {/* Hero */}
       <section className="border-b border-border bg-paper">
-        <div className="mx-auto max-w-7xl px-4 py-8 sm:px-6 lg:px-8">
+        <div className="mx-auto max-w-[1776px] px-4 py-8 sm:px-6 lg:px-8">
           <Link
             href="/roster"
             className="inline-flex items-center gap-1.5 text-sm text-muted-foreground transition-colors hover:text-ink"
@@ -192,7 +192,7 @@ export default async function PlayerBioPage({
 
       {/* Body */}
       <section className="bg-paper py-12 sm:py-16">
-        <div className="mx-auto grid max-w-7xl gap-10 px-4 sm:px-6 lg:grid-cols-[1fr_320px] lg:px-8">
+        <div className="mx-auto grid max-w-[1776px] gap-10 px-4 sm:px-6 lg:grid-cols-[1fr_320px] lg:px-8">
           {/* Left column — bio, history, stats */}
           <div className="space-y-10">
             {/* Bio */}
@@ -230,7 +230,7 @@ export default async function PlayerBioPage({
                           </td>
                           <td className="px-4 py-3 text-ink/80">{h.team}</td>
                           <td className="px-4 py-3 text-muted-foreground">
-                            {h.note || "—"}
+                            {h.note || "-"}
                           </td>
                         </tr>
                       ))}
@@ -249,7 +249,7 @@ export default async function PlayerBioPage({
               <h2 className="font-heading text-2xl text-ink">Season Stats</h2>
               <div className="mt-3 flex items-center gap-3 rounded-xl border border-dashed border-border p-6 text-sm text-muted-foreground">
                 <Trophy className="h-5 w-5 text-accent" />
-                Stats coming soon — match data will appear here once the season is logged.
+                No stats logged yet.
               </div>
             </div>
           </div>

@@ -52,18 +52,18 @@ export default function MediaPage() {
   return (
     <>
       <section className="bg-paper py-16 sm:py-20">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div className="mx-auto max-w-[1776px] px-4 sm:px-6 lg:px-8">
           <h1 className="font-heading text-3xl font-bold tracking-tight text-ink sm:text-4xl">
             Media
           </h1>
           <p className="mt-2 text-muted-foreground">
-            Match footage, training clips, and game day photos.
+            Game footage and photos.
           </p>
         </div>
       </section>
 
       <section className="bg-paper py-12 sm:py-16">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div className="mx-auto max-w-[1776px] px-4 sm:px-6 lg:px-8">
           {loading ? (
             <div className="mt-12 text-center text-muted-foreground">Loading media...</div>
           ) : filtered.length > 0 ? (
@@ -128,10 +128,10 @@ export default function MediaPage() {
               <div className="mx-auto max-w-lg rounded-xl border border-border bg-white p-10">
                 <ImageIcon className="mx-auto h-12 w-12 text-ink" />
                 <h2 className="mt-4 font-heading text-xl font-bold text-ink">
-                  Follow us on Instagram for the latest
+                  Instagram
                 </h2>
                 <p className="mt-2 text-sm text-muted-foreground">
-                  Match day photos, training clips, behind-the-scenes content, and announcements. All posted to @baltimoreprofutsal.
+                  We post photos, clips and news to @baltimoreprofutsal.
                 </p>
                 <a
                   href="https://www.instagram.com/baltimoreprofutsal/"

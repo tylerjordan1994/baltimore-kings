@@ -5,50 +5,37 @@ import { ExternalLink, ArrowRight } from "lucide-react"
 // basePath handled by next.config.ts
 
 export const metadata: Metadata = {
-  title: "Affiliations | Baltimore Kings",
+  title: "Leagues | Baltimore Kings",
   description:
-    "Baltimore Kings affiliations and league partnerships — Pro Soccer Alliance (League 1 Futsal), the MASL (Divisions 2 & 3), and the USA Futsal Federation.",
+    "The leagues Baltimore Kings teams play in: Pro-SA League 1 Futsal and the PRO-SA Indoor Soccer League.",
 }
 
 const affiliations = [
   {
-    name: "Pro Soccer Alliance",
-    shortName: "Pro-SA",
-    category: "Sanctioning Body",
-    tagline: "League 1 Futsal — premier sanctioned futsal in the United States",
+    name: "Pro-SA League 1 Futsal",
+    shortName: "L1F",
+    category: "Futsal",
+    tagline: "Kings 1 and Kings 2",
     description:
-      "The Pro Soccer Alliance is the governing and sanctioning body behind League 1 Futsal — the highest level of organized competitive futsal in the Mid-Atlantic and one of the premier futsal competitions in the country. Baltimore Kings are founding members of both the Pro-SA and League 1 Futsal, having helped build the infrastructure for legitimate adult competitive futsal from the ground up.",
+      "Kings 1 and Kings 2 both play in Pro-SA League 1 Futsal (L1F). Kings 1 won the 2026 title at 10-0-1.",
     url: "http://www.prosocceralliance.com/",
     detail:
-      "League 1 Futsal uses FIFA futsal rules, a low-bounce ball, and proper futsal court dimensions. Sanctioned competition, registered officials, and season standings. This is not recreational.",
+      "Home games at Benfield Sportscenter in Millersville and GOALS Baltimore.",
     logoPlaceholder: "PRO-SA",
     accent: true,
   },
   {
-    name: "MASL — Arena Soccer (Divisions 2 & 3)",
-    shortName: "MASL",
-    category: "Arena Soccer League",
-    tagline: "The club competes in MASL2 and MASL3",
+    name: "PRO-SA Indoor Soccer League",
+    shortName: "PRO-SA Indoor",
+    category: "Arena",
+    tagline: "Salisbury Steaks",
     description:
-      "The Major Arena Soccer League is the arena soccer pyramid. The club competes across two of its divisions: a Kings side in MASL3 (drawn from both Kings 1 and Kings 2) and the Salisbury Steaks in MASL2. The Steaks are part of the club — a club squad, not an outside affiliate — and the top of our arena pathway. MASL1 sits above: the Baltimore Blast has scouted from this club before.",
-    url: "https://www.masl3.com/",
-    detail:
-      "Arena soccer uses a larger court with boards, a standard indoor ball, and wall passes. MASL3 is played at GOALS Baltimore; the Steaks compete at MASL2.",
-    logoPlaceholder: "MASL",
-    accent: false,
-  },
-  {
-    name: "USA Futsal Federation",
-    shortName: "USA Futsal",
-    category: "National Federation",
-    tagline: "The Court — national training center for U.S. futsal",
-    description:
-      "The Court, opening June 15 beside The Soccer Factory in Forest Hill, MD, is the national training center of the USA Futsal Federation and the home base for the U.S. Men's international futsal team. The Kings' affiliation with this facility puts our players in the same building as the highest level of American futsal.",
+      "The Salisbury Steaks are the club's arena team. They play in the PRO-SA Indoor Soccer League.",
     url: undefined,
     detail:
-      "The Court is purpose-built for futsal and affiliated with The Soccer Factory (98 Industry Ln, Forest Hill, MD 21050).",
-    logoPlaceholder: "USAF",
-    accent: true,
+      "Home games at GOALS Baltimore, 6159 Edmondson Ave, Catonsville MD, January 1 to April 18, 2027.",
+    logoPlaceholder: "PRO-SA",
+    accent: false,
   },
 ]
 
@@ -57,22 +44,22 @@ export default function AffiliationsPage() {
     <>
       {/* Hero */}
       <section className="bg-paper py-24 sm:py-28">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div className="mx-auto max-w-[1776px] px-4 sm:px-6 lg:px-8">
           <p className="font-heading text-xs font-semibold uppercase tracking-widest text-accent">
-            Affiliations &amp; Partners
+            Leagues
           </p>
           <h1 className="mt-3 font-heading text-4xl font-bold tracking-tight text-ink sm:text-5xl">
-            Connected to the game at every level
+            Where our teams play
           </h1>
           <p className="mt-4 max-w-2xl text-lg text-muted-foreground">
-            Baltimore Kings don't operate in isolation. We're a founding member of the Pro Soccer Alliance, field a Kings side in MASL3 and the Salisbury Steaks in MASL2 (both part of the club), and train at the USA Futsal Federation's national center — giving our players a clear ladder from competitive club play to professional indoor soccer.
+            Two futsal teams in L1F and one arena team in the PRO-SA Indoor Soccer League.
           </p>
         </div>
       </section>
 
       {/* Affiliation cards */}
       <section className="bg-paper pb-24">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 space-y-8">
+        <div className="mx-auto max-w-[1776px] px-4 sm:px-6 lg:px-8 space-y-8">
           {affiliations.map((aff) => (
             <div
               key={aff.name}
@@ -132,24 +119,24 @@ export default function AffiliationsPage() {
 
       {/* How the ladder works */}
       <section className="border-t border-border bg-brand py-20">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div className="mx-auto max-w-[1776px] px-4 sm:px-6 lg:px-8">
           <div className="text-center">
             <p className="font-heading text-xs font-semibold uppercase tracking-widest text-accent">
               The Pathway
             </p>
             <h2 className="mt-3 font-heading text-3xl font-bold tracking-tight text-white sm:text-4xl">
-              From Kings to professional soccer
+              How players move up
             </h2>
             <p className="mx-auto mt-4 max-w-2xl text-white/80">
-              The Kings system is connected at every level. Joining our futsal program puts you on the same ladder as players who have gone on to compete professionally.
+              Level, attendance and paying your share decide minutes. Level comes first.
             </p>
           </div>
 
           <div className="mt-12 grid gap-4 sm:grid-cols-3">
             {[
-              { step: "01", title: "Baltimore Kings", sub: "League 1 Futsal + MASL3" },
-              { step: "02", title: "Salisbury Steaks", sub: "MASL2 Arena Soccer" },
-              { step: "03", title: "MASL1", sub: "Professional Arena Soccer" },
+              { step: "01", title: "Kings 2", sub: "Pro-SA League 1 Futsal" },
+              { step: "02", title: "Kings 1", sub: "Pro-SA League 1 Futsal" },
+              { step: "03", title: "Salisbury Steaks", sub: "PRO-SA Indoor Soccer League" },
             ].map((item, i) => (
               <div key={item.step} className="relative rounded-xl bg-white/10 p-6 text-center">
                 {i < 2 && (
@@ -169,7 +156,7 @@ export default function AffiliationsPage() {
               href="/teams/pathway"
               className="inline-flex items-center gap-2 rounded-full border border-accent/40 px-6 py-3 font-heading text-sm font-semibold text-accent transition-colors hover:bg-accent/10"
             >
-              Learn more about the pathway
+              The pathway
               <ArrowRight className="h-4 w-4" />
             </Link>
           </div>

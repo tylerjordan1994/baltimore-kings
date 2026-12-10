@@ -90,7 +90,7 @@ export function DbSiteHeader({ nav, logoUrl }: { nav: NavNode[]; logoUrl?: strin
           : "border-b border-transparent bg-transparent"
       }`}
     >
-      <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:px-6 md:h-20 lg:px-8">
+      <div className="mx-auto flex h-16 max-w-[1776px] items-center justify-between px-4 sm:px-6 md:h-20 lg:px-8">
         <a href={BASE} className="flex items-center gap-2">
           <HeaderLogo logoUrl={logoUrl ?? null} />
           <span className={`hidden font-heading text-lg font-bold tracking-tight transition-colors duration-300 sm:inline-block ${solid ? "text-ink" : "text-paper"}`}>Baltimore Kings</span>

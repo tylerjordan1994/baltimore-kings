@@ -180,7 +180,7 @@ export default async function HomePage() {
       
       {/* ═══════════════ 3. WHAT IT TAKES ═══════════════ */}
       <section className="bg-paper py-20 sm:py-28">
-        <div className="mx-auto max-w-7xl px-6 lg:px-8">
+        <div className="mx-auto max-w-[1776px] px-6 lg:px-8">
           <div className="grid gap-12 lg:grid-cols-[1fr_1.4fr] lg:items-start">
             <Reveal variant="up">
               <h2 className="max-w-md font-heading text-3xl leading-tight text-ink sm:text-5xl">
@@ -222,7 +222,7 @@ export default async function HomePage() {
 
       {/* ═══════════════ 4. PROGRAMS ═══════════════ */}
       <section className="relative bg-paper pb-24 sm:pb-32">
-                <div className="mx-auto max-w-7xl px-6 lg:px-8">
+                <div className="mx-auto max-w-[1776px] px-6 lg:px-8">
           <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
             <div>
                             <Reveal variant="up" delay={120}>
@@ -326,7 +326,7 @@ export default async function HomePage() {
 
       {/* ═══════════════ 5. ABOUT — parallax split ═══════════════ */}
       <section className="bg-paper py-24 sm:py-32">
-        <div className="mx-auto max-w-7xl px-6 lg:px-8">
+        <div className="mx-auto max-w-[1776px] px-6 lg:px-8">
           <div className="grid items-center gap-12 lg:grid-cols-2">
             <Reveal variant="left">
               <div className="relative">
@@ -374,7 +374,7 @@ export default async function HomePage() {
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img src={`${BP}/photos/futsal-action.jpg`} alt="Baltimore Kings futsal match" className="absolute inset-0 h-full w-full object-cover" />
         <div className="absolute inset-0 bg-gradient-to-t from-court/85 via-transparent to-transparent" />
-        <div className="relative mx-auto flex h-full max-w-7xl items-end px-6 pb-12 lg:px-8">
+        <div className="relative mx-auto flex h-full max-w-[1776px] items-end px-6 pb-12 lg:px-8">
           <p className="max-w-xl font-heading text-2xl leading-snug text-paper sm:text-3xl">
             Futsal is five a side with a smaller, heavier ball. Less room, more touches, faster decisions.
           </p>
@@ -383,7 +383,7 @@ export default async function HomePage() {
 
       {/* ═══════════════ 7. WHERE WE PLAY ═══════════════ */}
       <section className="bg-paper py-24 sm:py-32">
-        <div className="mx-auto max-w-7xl px-6 lg:px-8">
+        <div className="mx-auto max-w-[1776px] px-6 lg:px-8">
                     <Reveal variant="up" delay={110}>
             <h2 className="mt-3 max-w-xl font-heading text-3xl leading-tight text-ink sm:text-5xl">
               Where we play
@@ -443,7 +443,7 @@ export default async function HomePage() {
 
       {/* ═══════════════ 8. ON INSTAGRAM ═══════════════ */}
       <section className="bg-secondary py-20 sm:py-28">
-        <div className="mx-auto max-w-7xl px-6 lg:px-8">
+        <div className="mx-auto max-w-[1776px] px-6 lg:px-8">
           <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
             <div>
                             <Reveal variant="up" delay={110}>
@@ -476,7 +476,7 @@ export default async function HomePage() {
 
       {/* ═══════════════ 9. SPONSORS — by tier ═══════════════ */}
       <section className="border-y border-border bg-paper py-20 sm:py-28">
-        <div className="mx-auto max-w-7xl px-6 lg:px-8">
+        <div className="mx-auto max-w-[1776px] px-6 lg:px-8">
           <div className="flex flex-col gap-6 sm:flex-row sm:items-end sm:justify-between">
             <div>
                             <Reveal variant="up" delay={110}>

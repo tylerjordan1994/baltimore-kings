@@ -6,7 +6,7 @@ import { TeamRosterGrid, type TeamRosterEntry } from "@/components/team-roster-g
 
 export const metadata = {
   title: "Futsal Kings 2",
-  description: "Baltimore Kings Futsal Kings 2 — the development squad. Building the next generation of Kings players through League 1 Futsal competition.",
+  description: "Baltimore Kings Futsal Kings 2. Pro-SA League 1 Futsal.",
 }
 
 export const dynamic = "force-dynamic"
@@ -60,21 +60,19 @@ export default async function FutsalKings2Page() {
     <>
       {/* Hero */}
       <section className="relative overflow-hidden bg-paper py-20 sm:py-28">
-        <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div className="relative mx-auto max-w-[1776px] px-4 sm:px-6 lg:px-8">
           <div className="mb-10 overflow-hidden rounded-2xl">
             <img src="/project/football-team/photos/futsal-kings-2.jpg" alt="Futsal Kings 2 team photo" className="w-full h-auto max-h-[480px] object-cover" />
           </div>
           <div className="max-w-2xl">
             <p className="font-heading text-sm font-semibold uppercase tracking-widest text-brand">
-              Pro-SA Futsal League 1
+              Pro-SA League 1 Futsal
             </p>
             <h1 className="mt-3 font-heading text-4xl font-bold tracking-tight text-ink sm:text-5xl">
               Futsal Kings 2
             </h1>
             <p className="mt-4 text-lg text-muted-foreground">
-              The development squad. Same methodology, same pitch, same coaching philosophy
-              as the first team. Kings 2 is where players earn their way into the starting
-              lineup through consistent performance and dedication.
+              Kings 2 plays in Pro-SA League 1 Futsal. Most new players start here.
             </p>
             <div className="mt-8 flex flex-wrap gap-4">
               <Link href="/apply">
@@ -95,7 +93,7 @@ export default async function FutsalKings2Page() {
 
       {/* Roster */}
       <section className="bg-paper py-16 sm:py-20">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div className="mx-auto max-w-[1776px] px-4 sm:px-6 lg:px-8">
           <h2 className="font-heading text-2xl font-bold tracking-tight text-ink sm:text-3xl">Roster</h2>
           <p className="mt-2 text-muted-foreground">Current active players for the Futsal Kings 2 season.</p>
 
@@ -105,7 +103,7 @@ export default async function FutsalKings2Page() {
 
       {/* Schedule */}
       <section id="schedule" className="border-t border-border bg-paper py-16 sm:py-20">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div className="mx-auto max-w-[1776px] px-4 sm:px-6 lg:px-8">
           <h2 className="font-heading text-2xl font-bold tracking-tight text-ink sm:text-3xl">Schedule &amp; Results</h2>
           <p className="mt-2 text-muted-foreground">All Futsal Kings 2 matches this season.</p>
 
@@ -137,7 +135,7 @@ export default async function FutsalKings2Page() {
               <Calendar className="mx-auto h-10 w-10 text-muted-foreground" />
               <p className="mt-3 font-heading text-lg font-semibold text-ink">Schedule not yet released</p>
               <p className="mt-1 text-sm text-muted-foreground">
-                Games will be posted once the league finalizes matchups.
+                We will post games once the league sets them.
               </p>
             </div>
           )}
@@ -146,24 +144,15 @@ export default async function FutsalKings2Page() {
 
       {/* Development Pathway */}
       <section className="border-t border-border bg-paper py-16 sm:py-20">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div className="mx-auto max-w-[1776px] px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl">
             <h2 className="font-heading text-2xl font-bold tracking-tight text-ink sm:text-3xl">
-              Development Pathway
+              Moving up
             </h2>
             <div className="mt-6 space-y-4 text-ink/80">
               <p>
-                Kings 2 is not a B-team — it is a development environment with a clear promotion
-                path. Players who demonstrate consistent quality, tactical understanding, and
-                professionalism move up to Kings 1.
-              </p>
-              <p>
-                Both squads train together regularly, share the same tactical framework, and
-                compete in League 1 Futsal. The difference is minutes and matchday responsibility
-                — not quality of coaching or environment.
-              </p>
-              <p>
-                If you are new to the club, Kings 2 is likely where you start. Earn your place.
+                Players move from Kings 2 to Kings 1, then to the Salisbury Steaks.
+                Level, attendance and paying your share decide minutes. Level comes first.
               </p>
             </div>
             <div className="mt-8">

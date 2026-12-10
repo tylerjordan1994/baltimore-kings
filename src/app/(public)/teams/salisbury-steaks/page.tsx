@@ -5,9 +5,9 @@ import { ArrowRight, Calendar } from "lucide-react"
 import { TeamRosterGrid, type TeamRosterEntry } from "@/components/team-roster-grid"
 
 export const metadata = {
-  title: "Salisbury Steaks (MASL2)",
+  title: "Salisbury Steaks",
   description:
-    "The Salisbury Steaks are the Baltimore Kings' Major Arena Soccer League 2 side — part of the club, the top of the arena pathway, drawn from the Kings squads.",
+    "The Salisbury Steaks are the Baltimore Kings arena team. They play in the PRO-SA Indoor Soccer League at GOALS Baltimore.",
 }
 
 /* eslint-disable @typescript-eslint/no-explicit-any */
@@ -48,17 +48,16 @@ export default async function SteaksPage() {
   return (
     <>
       <section className="relative overflow-hidden bg-paper py-20 sm:py-28">
-        <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div className="relative mx-auto max-w-[1776px] px-4 sm:px-6 lg:px-8">
           <div className="mb-10 overflow-hidden rounded-2xl">
             <img src="/project/football-team/photos/player-arena.jpg" alt="Salisbury Steaks arena soccer" className="h-auto max-h-[480px] w-full object-cover" />
           </div>
           <div className="max-w-2xl">
-            <p className="font-heading text-sm font-semibold uppercase tracking-widest text-brand">Major Arena Soccer League 2</p>
+            <p className="font-heading text-sm font-semibold uppercase tracking-widest text-brand">PRO-SA Indoor Soccer League</p>
             <h1 className="mt-3 font-heading text-4xl font-bold tracking-tight text-ink sm:text-5xl">Salisbury Steaks</h1>
             <p className="mt-4 text-lg text-muted-foreground">
-              The Steaks are the club&apos;s MASL2 side — the top of the arena pathway and the highest level
-              the Baltimore Kings compete at. Six-a-side on a walled arena: faster, more physical, a different test.
-              This is a club squad, not an affiliate.
+              The Steaks are the club&apos;s arena team. Home games are at GOALS Baltimore, 6159 Edmondson Ave,
+              Catonsville MD, from January 1 to April 18, 2027.
             </p>
             <div className="mt-8 flex flex-wrap gap-4">
               <Link href="/apply">
@@ -77,17 +76,17 @@ export default async function SteaksPage() {
       </section>
 
       <section className="bg-paper py-16 sm:py-20">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div className="mx-auto max-w-[1776px] px-4 sm:px-6 lg:px-8">
           <h2 className="font-heading text-2xl font-bold tracking-tight text-ink sm:text-3xl">Roster</h2>
-          <p className="mt-2 text-muted-foreground">The Steaks draw from across the club&apos;s Kings squads.</p>
+          <p className="mt-2 text-muted-foreground">Players come from Kings 1 and Kings 2.</p>
           <TeamRosterGrid members={members} />
         </div>
       </section>
 
       <section id="schedule" className="border-t border-border bg-paper py-16 sm:py-20">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div className="mx-auto max-w-[1776px] px-4 sm:px-6 lg:px-8">
           <h2 className="font-heading text-2xl font-bold tracking-tight text-ink sm:text-3xl">Schedule &amp; Results</h2>
-          <p className="mt-2 text-muted-foreground">All Salisbury Steaks MASL2 matches.</p>
+          <p className="mt-2 text-muted-foreground">Salisbury Steaks games this season.</p>
           {allGames.length > 0 ? (
             <div className="mt-8 space-y-8">
               {upcoming.length > 0 && (
@@ -107,29 +106,24 @@ export default async function SteaksPage() {
             <div className="mt-8 rounded-xl border border-dashed border-border p-12 text-center">
               <Calendar className="mx-auto h-10 w-10 text-muted-foreground" />
               <p className="mt-3 font-heading text-lg font-semibold text-ink">Schedule not yet released</p>
-              <p className="mt-1 text-sm text-muted-foreground">Games will be posted once the league finalizes matchups.</p>
+              <p className="mt-1 text-sm text-muted-foreground">We will post games once the league sets them.</p>
             </div>
           )}
         </div>
       </section>
 
       <section className="border-t border-border bg-paper py-16 sm:py-20">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div className="mx-auto max-w-[1776px] px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl">
             <h2 className="font-heading text-2xl font-bold tracking-tight text-ink sm:text-3xl">Where the Steaks fit</h2>
             <div className="mt-6 space-y-4 text-ink/80">
               <p>
-                The club fields three squads: <strong>Futsal Kings 1</strong> and <strong>Kings 2</strong> in Pro-SA League 1 futsal,
-                and the <strong>Salisbury Steaks</strong> in MASL2. The Steaks are part of the club — not an outside affiliate.
+                The club has three teams. <strong>Futsal Kings 1</strong> and <strong>Kings 2</strong> play in Pro-SA League 1 Futsal.
+                The <strong>Salisbury Steaks</strong> play arena soccer in the PRO-SA Indoor Soccer League.
               </p>
               <p>
-                On the arena side the club competes in <strong>MASL2 and MASL3 together</strong>: the Steaks at MASL2,
-                and a Kings side at MASL3 drawn from both Kings 1 and Kings 2. There is no separate &quot;Kings 2&quot; arena team —
-                MASL3 is one Kings group made up of players from across the futsal squads.
-              </p>
-              <p>
-                The arena pathway runs Kings 2 → Kings 1 → Steaks → and, for the best, a shot at MASL1.
-                <strong> Baltimore Blast</strong> (MASL1) has scouted from this club before.
+                The pathway is Kings 2, then Kings 1, then the Steaks. Level, attendance and paying your share decide minutes.
+                Level comes first.
               </p>
             </div>
             <div className="mt-8">

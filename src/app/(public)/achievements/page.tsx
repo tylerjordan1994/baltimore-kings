@@ -51,10 +51,10 @@ export default async function AchievementsPage() {
       id: "static-1",
       kind: "club",
       profile_id: null,
-      title: "MASL3 Playoff Hosts",
-      description: "Baltimore Kings hosted MASL3 playoffs in Fredericksburg, VA, March 2025.",
-      achievement_date: "2025-03-01",
-      season: null,
+      title: "2026 L1F Champions",
+      description: "Kings 1 went 10-0-1 and beat Fuego FC 5-1 in the final at Benfield Sportscenter.",
+      achievement_date: "2026-01-01",
+      season: "2026",
       photo_url: null,
       team_id: null,
       profiles: null,
@@ -63,22 +63,10 @@ export default async function AchievementsPage() {
       id: "static-2",
       kind: "club",
       profile_id: null,
-      title: "League 1 Futsal Founding Club",
-      description: "Founding member of League 1 Futsal — the premier futsal competition in the Mid-Atlantic.",
-      achievement_date: "2012-01-01",
-      season: null,
-      photo_url: null,
-      team_id: null,
-      profiles: null,
-    },
-    {
-      id: "static-3",
-      kind: "club",
-      profile_id: null,
-      title: "PRO-SA Founding Club",
-      description: "Founding member of the Pro Soccer Alliance, building the infrastructure for professional indoor soccer in America.",
-      achievement_date: "2012-01-01",
-      season: null,
+      title: "National Team Camp Invite",
+      description: "Gavin Boyer was invited to U.S. Futsal Men's National Team camp.",
+      achievement_date: null,
+      season: "2026",
       photo_url: null,
       team_id: null,
       profiles: null,
@@ -101,20 +89,20 @@ export default async function AchievementsPage() {
           alt="Baltimore Kings"
           className="absolute inset-0 h-full w-full object-cover opacity-25"
         />
-        <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div className="relative mx-auto max-w-[1776px] px-4 sm:px-6 lg:px-8">
           <h1 className="font-heading text-3xl font-bold tracking-tight text-white sm:text-4xl">
             Achievements
           </h1>
           <p className="mt-2 text-white/80">
-            What the club and its players have earned.
+            Titles and player honors.
           </p>
         </div>
       </section>
 
       {/* Club Achievements */}
       <section className="bg-paper py-12 sm:py-16">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <h2 className="font-heading text-2xl font-bold tracking-tight text-ink">Club Achievements</h2>
+        <div className="mx-auto max-w-[1776px] px-4 sm:px-6 lg:px-8">
+          <h2 className="font-heading text-2xl font-bold tracking-tight text-ink">Club</h2>
 
           <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {displayClubAchievements.map((a) => {
@@ -149,10 +137,10 @@ export default async function AchievementsPage() {
 
       {/* Photo strip */}
       <section className="bg-paper px-4 pb-4 sm:px-6 lg:px-8">
-        <div className="mx-auto max-w-7xl">
+        <div className="mx-auto max-w-[1776px]">
           <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
             <img src="/project/football-team/photos/player-arena.jpg" alt="Player in arena" className="h-32 w-full rounded-xl object-cover sm:h-44" />
-            <img src="/project/football-team/photos/masl3-huddle.jpg" alt="MASL3 team" className="h-32 w-full rounded-xl object-cover sm:h-44" />
+            <img src="/project/football-team/photos/masl3-huddle.jpg" alt="Kings team huddle" className="h-32 w-full rounded-xl object-cover sm:h-44" />
             <img src="/project/football-team/photos/futsal-kings-1-alt.jpg" alt="Futsal Kings" className="h-32 w-full rounded-xl object-cover sm:h-44" />
             <img src="/project/football-team/photos/ball-red-goal.jpg" alt="Goal moment" className="h-32 w-full rounded-xl object-cover sm:h-44" />
           </div>
@@ -161,8 +149,8 @@ export default async function AchievementsPage() {
 
       {/* Player Highlights */}
       <section className="border-t border-border bg-paper py-12 sm:py-16">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <h2 className="font-heading text-2xl font-bold tracking-tight text-ink">Player Highlights</h2>
+        <div className="mx-auto max-w-[1776px] px-4 sm:px-6 lg:px-8">
+          <h2 className="font-heading text-2xl font-bold tracking-tight text-ink">Players</h2>
 
           {playerHighlights.length > 0 ? (
             <div className="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
@@ -217,9 +205,9 @@ export default async function AchievementsPage() {
           ) : (
             <div className="mt-6 rounded-xl border border-dashed border-border p-12 text-center">
               <Star className="mx-auto h-10 w-10 text-muted-foreground" />
-              <p className="mt-3 font-heading text-lg font-semibold text-ink">Spotlight coming</p>
+              <p className="mt-3 font-heading text-lg font-semibold text-ink">Nothing posted yet</p>
               <p className="mt-1 text-sm text-muted-foreground">
-                Individual player awards and highlights get posted here after each season.
+                We post player awards here after each season.
               </p>
             </div>
           )}

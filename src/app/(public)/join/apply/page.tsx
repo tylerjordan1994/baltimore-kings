@@ -67,7 +67,7 @@ export default function JoinApplyPage() {
           <CheckCircle className="mx-auto h-12 w-12 text-accent" />
           <h1 className="mt-4 font-heading text-2xl font-bold text-ink">Application received</h1>
           <p className="mt-2 text-muted-foreground">
-            A coach will review your info and reach out within a week. Check your email.
+            We will review it and get back to you by email.
           </p>
         </div>
       </section>
@@ -78,7 +78,7 @@ export default function JoinApplyPage() {
     <>
       {/* Hero */}
       <section className="bg-paper py-16 sm:py-20">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div className="mx-auto max-w-[1776px] px-4 sm:px-6 lg:px-8">
           <h1 className="font-heading text-3xl font-bold tracking-tight text-ink sm:text-4xl">
             Join the Kings
           </h1>

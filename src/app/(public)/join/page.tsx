@@ -4,33 +4,33 @@ import type { Metadata } from "next"
 
 export const metadata: Metadata = {
   title: "Join the Baltimore Kings",
-  description: "Baltimore's competitive futsal and arena soccer club. See what we offer, what it costs, and how to apply.",
+  description: "Baltimore futsal and arena soccer club. Teams, costs and how to apply.",
 }
 
 const sections = [
   {
-    title: "Why the Kings",
-    description: "A founding club of League 1 Futsal and PRO-SA. This is the real thing — structured competition, professional coaching, a pathway to the top.",
+    title: "About the club",
+    description: "Founded in 2015. Two futsal teams in Pro-SA League 1 Futsal and an arena team, the Salisbury Steaks.",
     href: "/join/why-kings",
   },
   {
-    title: "The Pathway",
-    description: "Two ladders from development to professional. Futsal and arena soccer, connected by the same club system.",
+    title: "Pathway",
+    description: "Kings 2, then Kings 1, then the Salisbury Steaks.",
     href: "/join/pathway",
   },
   {
-    title: "How We Develop Players",
-    description: "Tactical curriculum, regular evaluations, and an orientation process that gets new players integrated fast.",
+    title: "Development",
+    description: "How we decide minutes and how new players get started.",
     href: "/join/development",
   },
   {
-    title: "What It Costs",
-    description: "Transparent pricing. No surprises. Payment plans available if you need them.",
+    title: "Costs",
+    description: "Court rental is split among the players.",
     href: "/join/costs",
   },
   {
-    title: "Start Your Application",
-    description: "Fill out the form. A coach reviews every submission and reaches out within a week.",
+    title: "Apply",
+    description: "Fill out the form and we will get back to you.",
     href: "/join/apply",
   },
 ]
@@ -45,19 +45,19 @@ export default function JoinPage() {
           alt="Baltimore Kings futsal team"
           className="absolute inset-0 h-full w-full object-cover opacity-25"
         />
-        <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div className="relative mx-auto max-w-[1776px] px-4 sm:px-6 lg:px-8">
           <h1 className="font-heading text-4xl font-bold tracking-tight text-white sm:text-5xl lg:text-6xl">
-            This is what a serious futsal club looks like.
+            Join the Kings
           </h1>
           <p className="mt-6 max-w-2xl text-lg text-white/80">
-            Competitive adults. Structured seasons. A real pathway from development to professional indoor soccer.
+            Adult futsal in Pro-SA League 1 Futsal, plus arena soccer with the Salisbury Steaks.
           </p>
         </div>
       </section>
 
       {/* Sections */}
       <section className="bg-paper pb-24">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div className="mx-auto max-w-[1776px] px-4 sm:px-6 lg:px-8">
           <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {sections.map((section) => (
               <Link

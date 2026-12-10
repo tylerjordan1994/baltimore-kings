@@ -4,51 +4,32 @@ import { Button } from "@/components/ui/button"
 import { ArrowRight, ArrowDown } from "lucide-react"
 
 export const metadata: Metadata = {
-  title: "Pathway to MASL2 | Baltimore Kings",
+  title: "Pathway | Baltimore Kings",
   description:
-    "The Baltimore Kings competitive pathway — from futsal development through Kings 2, Kings 1, and MASL3 arena soccer up to the Salisbury Steaks MASL2 affiliate.",
+    "How players move up at the Baltimore Kings: Kings 2, then Kings 1, then the Salisbury Steaks.",
 }
 
 const RUNGS = [
   {
-    tag: "Entry",
-    title: "Futsal Development",
-    href: "/teams/futsal-kings-2",
-    photo: "/project/football-team/photos/futsal-action.jpg",
-    blurb:
-      "Every player starts on the futsal court. Five-a-side, low-bounce ball, flat surface — the format that builds the cleanest first touch and the fastest decision-making in the game. New players join here, learn the club's methodology, and earn their place.",
-  },
-  {
-    tag: "Step 2",
+    tag: "Step 1",
     title: "Futsal Kings 2",
     href: "/teams/futsal-kings-2",
     photo: "/project/football-team/photos/futsal-kings-2.jpg",
-    blurb:
-      "The development squad — not a B-team, but a proving ground. Same coaching, same tactical framework, same standards as the first team. Consistent quality and professionalism here earns a call-up to Kings 1.",
+    blurb: "Most new players start here. Kings 2 plays in Pro-SA League 1 Futsal.",
   },
   {
-    tag: "Step 3",
+    tag: "Step 2",
     title: "Futsal Kings 1",
     href: "/teams/futsal-kings-1",
     photo: "/project/football-team/photos/futsal-kings-1.jpg",
-    blurb:
-      "The core of the club. League 1 futsal competition and the technical foundation everything else is built on. This is where the strongest futsal players compete week in, week out.",
+    blurb: "Kings 1 also plays in Pro-SA League 1 Futsal. 2026 L1F champions.",
   },
   {
-    tag: "Step 4",
-    title: "Kings MASL3 — Arena Soccer",
-    href: "/teams/masl3",
-    photo: "/project/football-team/photos/masl3-huddle.jpg",
-    blurb:
-      "Off-season arena soccer in Major Arena Soccer League 3. Six-a-side, boards, unlimited subs, 60-minute matches. Arena rewards the technique built on the futsal court — and puts players in front of the wider MASL scouting network.",
-  },
-  {
-    tag: "Top Rung",
-    title: "Salisbury Steaks — MASL2 Affiliate",
-    href: "/teams/masl3",
+    tag: "Step 3",
+    title: "Salisbury Steaks",
+    href: "/teams/salisbury-steaks",
     photo: "/project/football-team/photos/player-arena.jpg",
-    blurb:
-      "The Salisbury Steaks share management with the Baltimore Kings — same front office, same development philosophy. Standout MASL3 performers get called up to play MASL2 for Salisbury. No agent, no tryout circus: perform here, get promoted there.",
+    blurb: "The club's arena team, in the PRO-SA Indoor Soccer League. Home games at GOALS Baltimore.",
   },
 ]
 
@@ -63,23 +44,21 @@ export default function PathwayPage() {
           className="absolute inset-0 h-full w-full object-cover opacity-40"
         />
         <div className="absolute inset-0 bg-gradient-to-t from-court via-court/75 to-court/40" />
-        <div className="relative mx-auto max-w-7xl px-4 py-28 sm:px-6 sm:py-36 lg:px-8">
+        <div className="relative mx-auto max-w-[1776px] px-4 py-28 sm:px-6 sm:py-36 lg:px-8">
           <div className="max-w-2xl">
             <p className="font-heading text-sm font-semibold uppercase tracking-widest text-accent">
-              The Competitive Ladder
+              Pathway
             </p>
             <h1 className="mt-3 font-heading text-4xl font-bold tracking-tight text-paper sm:text-5xl">
-              Pathway to MASL2
+              How players move up
             </h1>
             <p className="mt-4 text-lg text-paper/80">
-              One club, one progression. From the futsal court to professional arena
-              soccer, the Baltimore Kings give every player a visible, merit-based route
-              upward — ending at the Salisbury Steaks, our MASL2 affiliate.
+              Kings 2, then Kings 1, then the Salisbury Steaks.
             </p>
             <div className="mt-8">
               <Link href="/apply">
                 <Button size="lg" className="bg-accent font-heading font-semibold text-ink hover:bg-accent/90 rounded-full">
-                  Start your pathway
+                  Apply
                   <ArrowRight className="ml-2 h-4 w-4" />
                 </Button>
               </Link>
@@ -92,17 +71,11 @@ export default function PathwayPage() {
       <section className="bg-paper py-16 sm:py-20">
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
           <h2 className="font-heading text-2xl font-bold tracking-tight text-ink sm:text-3xl">
-            How players move up
+            Who plays
           </h2>
           <div className="mt-6 space-y-4 text-ink/80">
             <p>
-              Most academies sell a dream with no ladder attached. The Kings do the
-              opposite. Every team in the club is a rung — and the rungs connect.
-            </p>
-            <p>
-              Coaching staff evaluate every player at every session and match. Promotion
-              is earned on the court: technical quality, tactical understanding, and
-              professionalism. There is no agent to hire and no politics to navigate.
+              Level, attendance and paying your share decide minutes. Level comes first.
             </p>
           </div>
         </div>
@@ -152,11 +125,10 @@ export default function PathwayPage() {
       <section className="border-t border-border bg-paper py-16 sm:py-20">
         <div className="mx-auto max-w-3xl px-4 text-center sm:px-6 lg:px-8">
           <h2 className="font-heading text-2xl font-bold tracking-tight text-ink sm:text-3xl">
-            The ladder is open
+            Try out
           </h2>
           <p className="mt-3 text-muted-foreground">
-            Wherever you are in your game, there is a rung for you. Try out, train, and
-            climb.
+            Send an application and we will get back to you.
           </p>
           <div className="mt-8 flex flex-wrap justify-center gap-4">
             <Link href="/apply">

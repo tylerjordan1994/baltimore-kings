@@ -8,7 +8,7 @@ import { ArrowRight, ExternalLink } from "lucide-react"
 export const metadata: Metadata = {
   title: "Partners & Sponsors | Baltimore Kings",
   description:
-    "Support the Baltimore Kings. Partner with Baltimore's competitive futsal and arena soccer club. Sponsorship opportunities available.",
+    "Sponsor the Baltimore Kings, a futsal and arena soccer club in Baltimore.",
 }
 
 type Sponsor = {
@@ -70,22 +70,22 @@ export default async function SponsorsPage() {
     <>
       {/* Hero */}
       <section className="bg-paper py-24 sm:py-28">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div className="mx-auto max-w-[1776px] px-4 sm:px-6 lg:px-8">
           <p className="font-heading text-xs font-semibold uppercase tracking-widest text-accent">
             Partners &amp; Sponsors
           </p>
           <h1 className="mt-3 font-heading text-4xl font-bold tracking-tight text-ink sm:text-5xl">
-            The brands behind the Kings
+            Sponsors
           </h1>
           <p className="mt-4 max-w-2xl text-lg text-muted-foreground">
-            Our sponsors make it possible to field competitive teams at the highest levels of adult futsal and arena soccer in the region. We partner with brands that believe in sport, community, and genuine competition.
+            Sponsors help cover court rental.
           </p>
         </div>
       </section>
 
       {/* Sponsor tiers */}
       <section className="bg-paper pb-16">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 space-y-14">
+        <div className="mx-auto max-w-[1776px] px-4 sm:px-6 lg:px-8 space-y-14">
           {hasSponsors ? (
             TIER_ORDER.filter((tier) => grouped[tier]).map((tier) => {
               const cfg = tierConfig[tier]
@@ -162,7 +162,7 @@ export default async function SponsorsPage() {
             /* Empty state with placeholder slots */
             <div>
               <p className="mb-8 text-center text-muted-foreground">
-                Sponsorship slots are available. Be one of the first brands to partner with the Kings.
+                Sponsorship slots are open.
               </p>
               <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
                 {Array.from({ length: 6 }).map((_, i) => (
@@ -186,30 +186,28 @@ export default async function SponsorsPage() {
 
       {/* Become a sponsor CTA */}
       <section className="border-t border-border bg-brand py-20">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div className="mx-auto max-w-[1776px] px-4 sm:px-6 lg:px-8">
           <div className="grid gap-10 lg:grid-cols-2 lg:items-center">
             <div>
               <p className="font-heading text-xs font-semibold uppercase tracking-widest text-accent">
-                Partner with Us
+                Sponsorship
               </p>
               <h2 className="mt-3 font-heading text-3xl font-bold tracking-tight text-white sm:text-4xl">
-                Become a Baltimore Kings sponsor
+                Sponsor the Kings
               </h2>
               <p className="mt-4 text-white/80">
-                We offer targeted sponsorship packages for local and regional businesses. Your brand will be seen by players, families, and fans across Baltimore and the greater Mid-Atlantic region — at games, on our website, and in club communications.
+                We work with local businesses. Email us and we can talk through options.
               </p>
             </div>
 
             <div className="rounded-2xl border border-white/10 bg-white/10 p-8 backdrop-blur-sm">
-              <h3 className="font-heading text-xl font-bold text-white">What we offer</h3>
+              <h3 className="font-heading text-xl font-bold text-white">Options</h3>
               <ul className="mt-5 space-y-3">
                 {[
                   "Jersey and kit branding",
                   "Website logo placement",
                   "Social media mentions",
                   "Game-day recognition",
-                  "MASL3 arena signage",
-                  "Club newsletter inclusion",
                 ].map((item) => (
                   <li key={item} className="flex items-center gap-3 text-sm text-white/90">
                     <span className="h-1.5 w-1.5 rounded-full bg-accent flex-shrink-0" />

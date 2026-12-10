@@ -1,34 +1,34 @@
 import type { Metadata } from "next"
 
 export const metadata: Metadata = {
-  title: "Why the Kings | Baltimore Kings",
-  description: "League 1 Futsal founding club. PRO-SA founding club. MASL3 representation. A futsal-first identity with a real pathway.",
+  title: "About the Kings | Baltimore Kings",
+  description: "Baltimore Kings: founded 2015, two teams in Pro-SA League 1 Futsal, and the Salisbury Steaks in the PRO-SA Indoor Soccer League.",
 }
 
 const differentiators = [
   {
-    title: "League 1 Futsal Founding Club",
-    description: "We helped build the top futsal league in the United States. This is the highest level of competitive adult futsal on the East Coast.",
+    title: "Founded 2015",
+    description: "A Baltimore futsal club since 2015.",
   },
   {
-    title: "PRO-SA Founding Club",
-    description: "Professional standards, amateur heart. We co-founded PRO-SA to create a legitimate structure for competitive adult soccer.",
+    title: "2026 L1F champions",
+    description: "Kings 1 went 10-0-1 and beat Fuego FC 5-1 in the final at Benfield Sportscenter.",
   },
   {
-    title: "MASL3 Representation",
-    description: "Arena soccer at the third division of the Major Arena Soccer League. Real games, real refs, real stakes.",
+    title: "National team camp",
+    description: "Gavin Boyer was invited to U.S. Futsal Men's National Team camp.",
   },
   {
-    title: "Pathway to MASL2",
-    description: "The Salisbury Steaks compete in MASL2. Kings players who earn it move up. This is a connected system, not a dead end.",
+    title: "Arena soccer",
+    description: "The Salisbury Steaks play in the PRO-SA Indoor Soccer League at GOALS Baltimore.",
   },
   {
-    title: "Professional Coaching",
-    description: "Coaches with playing history, tactical knowledge, and a development plan. Not volunteers running pickup.",
+    title: "How minutes work",
+    description: "Level, attendance and paying your share decide minutes. Level comes first.",
   },
   {
-    title: "Futsal-First Identity",
-    description: "We are a futsal club that also plays arena. The small-sided game is the foundation. Technical development happens here.",
+    title: "Costs",
+    description: "Court rental is split among the players. RSVPs and chat run on Heja.",
   },
 ]
 
@@ -42,18 +42,18 @@ export default function WhyKingsPage() {
           alt="Kings in action"
           className="absolute inset-0 h-full w-full object-cover opacity-30"
         />
-        <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div className="relative mx-auto max-w-[1776px] px-4 sm:px-6 lg:px-8">
           <h1 className="font-heading text-4xl font-bold tracking-tight text-white sm:text-5xl">
-            Why the Kings
+            About the Kings
           </h1>
           <p className="mt-4 max-w-2xl text-lg text-white/80">
-            There are rec leagues. There are college clubs. There are adult leagues that play once a week and call it competitive. This is not that.
+            The basics on the club before you apply.
           </p>
         </div>
       </section>
 
       <section className="bg-paper pb-12 pt-16">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div className="mx-auto max-w-[1776px] px-4 sm:px-6 lg:px-8">
           <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {differentiators.map((item) => (
               <div
@@ -74,7 +74,7 @@ export default function WhyKingsPage() {
 
       {/* Photo evidence section */}
       <section className="bg-paper py-16">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div className="mx-auto max-w-[1776px] px-4 sm:px-6 lg:px-8">
           <div className="grid gap-4 sm:grid-cols-3">
             <img
               src="/project/football-team/photos/masl3-huddle.jpg"
@@ -88,7 +88,7 @@ export default function WhyKingsPage() {
             />
             <img
               src="/project/football-team/photos/masl3-team.jpg"
-              alt="MASL3 team"
+              alt="Kings team"
               className="h-48 w-full rounded-xl object-cover sm:h-64"
             />
           </div>

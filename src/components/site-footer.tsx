@@ -20,7 +20,7 @@ export function SiteFooter({
       {/* Top accent gradient line */}
       <div className="absolute top-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-accent to-transparent" />
 
-      <div className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
+      <div className="mx-auto max-w-[1776px] px-4 py-16 sm:px-6 lg:px-8">
         <div className="grid grid-cols-2 gap-8 sm:gap-10 lg:grid-cols-4">
           {/* Club Info — full width on mobile/tablet so the link groups sit two-up */}
           <div className="col-span-2 lg:col-span-1">

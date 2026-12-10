@@ -6,7 +6,7 @@ import { TeamRosterGrid, type TeamRosterEntry } from "@/components/team-roster-g
 
 export const metadata = {
   title: "Futsal Kings 1",
-  description: "Baltimore Kings Pro-SA Futsal Kings 1 — the core of the club. Year-round development, technical precision, League 1 competition.",
+  description: "Baltimore Kings Futsal Kings 1. Pro-SA League 1 Futsal, 2026 L1F champions.",
 }
 
 export default async function FutsalKings1Page() {
@@ -58,21 +58,20 @@ export default async function FutsalKings1Page() {
     <>
       {/* Hero */}
       <section className="relative overflow-hidden bg-paper py-20 sm:py-28">
-        <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div className="relative mx-auto max-w-[1776px] px-4 sm:px-6 lg:px-8">
           <div className="mb-10 overflow-hidden rounded-2xl">
             <img src="/project/football-team/photos/futsal-kings-1.jpg" alt="Futsal Kings 1 team photo" className="w-full h-auto max-h-[480px] object-cover" />
           </div>
           <div className="max-w-2xl">
             <p className="font-heading text-sm font-semibold uppercase tracking-widest text-brand">
-              Pro-SA Futsal League 1
+              Pro-SA League 1 Futsal
             </p>
             <h1 className="mt-3 font-heading text-4xl font-bold tracking-tight text-ink sm:text-5xl">
               Futsal Kings 1
             </h1>
             <p className="mt-4 text-lg text-muted-foreground">
-              This is the core of the club. Five-a-side, low-bounce ball, flat court.
-              Pure technique and decision-making at speed. Year-round development,
-              League 1 competition, and the technical foundation everything else builds on.
+              Kings 1 plays in Pro-SA League 1 Futsal. We won the 2026 L1F title at 10-0-1
+              and beat Fuego FC 5-1 in the final at Benfield Sportscenter.
             </p>
             <div className="mt-8 flex flex-wrap gap-4">
               <Link href="/apply">
@@ -93,7 +92,7 @@ export default async function FutsalKings1Page() {
 
       {/* Roster */}
       <section className="bg-paper py-16 sm:py-20">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div className="mx-auto max-w-[1776px] px-4 sm:px-6 lg:px-8">
           <h2 className="font-heading text-2xl font-bold tracking-tight text-ink sm:text-3xl">Roster</h2>
           <p className="mt-2 text-muted-foreground">Current active players for the Futsal Kings 1 season.</p>
 
@@ -103,7 +102,7 @@ export default async function FutsalKings1Page() {
 
       {/* Schedule */}
       <section id="schedule" className="border-t border-border bg-paper py-16 sm:py-20">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div className="mx-auto max-w-[1776px] px-4 sm:px-6 lg:px-8">
           <h2 className="font-heading text-2xl font-bold tracking-tight text-ink sm:text-3xl">Schedule &amp; Results</h2>
           <p className="mt-2 text-muted-foreground">All Futsal Kings 1 matches this season.</p>
 
@@ -135,7 +134,7 @@ export default async function FutsalKings1Page() {
               <Calendar className="mx-auto h-10 w-10 text-muted-foreground" />
               <p className="mt-3 font-heading text-lg font-semibold text-ink">Schedule not yet released</p>
               <p className="mt-1 text-sm text-muted-foreground">
-                Games will be posted once the league finalizes matchups.
+                We will post games once the league sets them.
               </p>
             </div>
           )}
@@ -144,28 +143,15 @@ export default async function FutsalKings1Page() {
 
       {/* Why Futsal */}
       <section className="border-t border-border bg-paper py-16 sm:py-20">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div className="mx-auto max-w-[1776px] px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl">
             <h2 className="font-heading text-2xl font-bold tracking-tight text-ink sm:text-3xl">
-              Why Futsal
+              About the team
             </h2>
             <div className="mt-6 space-y-4 text-ink/80">
               <p>
-                Every top-level indoor player in the world trains futsal. The small court forces
-                faster decisions. The low-bounce ball demands cleaner first touches. There is no
-                wall to bail you out.
-              </p>
-              <p>
-                This is the primary program. Arena (MASL3) runs in the off-season for players
-                who want both formats — but the technical foundation is built here, on the futsal court.
-              </p>
-              <p>
-                The futsal pathway goes further than arena: Kings L1F → national-level futsal competitions,
-                professional futsal clubs domestically and internationally. The club develops players
-                for that trajectory.
-              </p>
-              <p>
-                Training sessions run year-round at Benfield Sportscenter in Severna Park.
+                Home games are at Benfield Sportscenter in Millersville and GOALS Baltimore.
+                Players from Kings 1 can also play arena soccer with the Salisbury Steaks.
               </p>
             </div>
             <div className="mt-8">

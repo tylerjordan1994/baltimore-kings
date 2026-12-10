@@ -8,7 +8,7 @@ export const dynamic = "force-dynamic"
 export const metadata: Metadata = {
   title: "Coaches | Baltimore Kings",
   description:
-    "Baltimore Kings coaching staff. Professional coaches with playing history and tactical expertise.",
+    "Baltimore Kings coaching staff.",
 }
 
 export default async function CoachesPage() {
@@ -25,20 +25,19 @@ export default async function CoachesPage() {
   return (
     <>
       <section className="border-b border-border bg-paper py-24 sm:py-32">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div className="mx-auto max-w-[1776px] px-4 sm:px-6 lg:px-8">
           <p className="eyebrow text-brand">Leadership</p>
           <h1 className="mt-3 font-heading text-4xl tracking-tight text-ink sm:text-5xl">
             Coaching Staff
           </h1>
           <p className="mt-4 max-w-2xl text-lg text-muted-foreground">
-            Coaches who have played the game at a high level and know how to develop
-            others. The people steering the Kings program day to day.
+            The people who run the Kings teams.
           </p>
         </div>
       </section>
 
       <section className="bg-paper py-16 sm:py-20">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div className="mx-auto max-w-[1776px] px-4 sm:px-6 lg:px-8">
           {list.length > 0 ? (
             <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
               {list.map((coach) => (
@@ -80,10 +79,10 @@ export default async function CoachesPage() {
             <div className="rounded-2xl border border-dashed border-border p-12 text-center">
               <Users className="mx-auto h-10 w-10 text-muted-foreground" />
               <p className="mt-3 font-heading text-lg text-ink">
-                Coaching staff coming soon
+                No coach profiles yet
               </p>
               <p className="mt-1 text-sm text-muted-foreground">
-                Coach profiles will be published here shortly.
+                Check back later.
               </p>
             </div>
           )}

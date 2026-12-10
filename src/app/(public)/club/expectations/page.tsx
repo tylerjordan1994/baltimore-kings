@@ -25,10 +25,10 @@ export default async function ExpectationsPage() {
       <section className="relative overflow-hidden bg-paper px-4 py-20 text-center sm:px-6 lg:px-8">
         <div className="relative mx-auto max-w-3xl">
           <h1 className="font-heading text-4xl font-bold tracking-tight text-ink sm:text-5xl">
-            What We Expect
+            Team expectations
           </h1>
           <p className="mt-4 text-lg text-muted-foreground">
-            Every player signs this. No exceptions.
+            Every player signs this.
           </p>
         </div>
       </section>
@@ -48,10 +48,10 @@ export default async function ExpectationsPage() {
       <section className="border-t border-border bg-paper px-4 py-16 text-center sm:px-6 lg:px-8">
         <div className="mx-auto max-w-2xl">
           <h2 className="font-heading text-2xl font-bold text-ink">
-            Ready to commit?
+            Try out
           </h2>
           <p className="mt-2 text-muted-foreground">
-            If you can live up to these standards, we want to hear from you.
+            If this works for you, send an application.
           </p>
           <Link
             href="/apply"

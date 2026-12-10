@@ -2,45 +2,33 @@ import type { Metadata } from "next"
 
 export const metadata: Metadata = {
   title: "Facilities | Baltimore Kings",
-  description: "The Court (USA Futsal Federation national training center), Benfield Sportscenter, and GOALS Baltimore. Where the Kings train and compete.",
+  description: "Where the Baltimore Kings train and play: The Court, Benfield Sportscenter and GOALS Baltimore.",
 }
 
 const venues = [
   {
     name: "The Court",
-    role: "National training center — USA Futsal Federation (opening June 15)",
-    address: "Forest Hill, MD — beside The Soccer Factory, 98 Industry Ln, Forest Hill, MD 21050",
+    role: "Training",
+    address: "98 Industry Ln, Forest Hill, MD 21050",
     photo: "/project/football-team/photos/venue-the-court.jpg",
-    features: [
-      "Opening June 15, affiliated with The Soccer Factory in Maryland",
-      "National training center of the USA Futsal Federation",
-      "Home base for the U.S. Men's international futsal team",
-    ],
-    parking: "On-site parking at the Industry Lane complex.",
+    features: ["Kings training sessions"],
+    parking: "",
   },
   {
     name: "Benfield Sportscenter",
-    role: "Futsal home court & practice facility",
+    role: "Futsal games",
     address: "1031 Benfield Blvd, Millersville, MD 21108",
     photo: "/project/football-team/photos/venue-benfield.webp",
-    features: [
-      "Dedicated futsal court with proper surface",
-      "Indoor climate-controlled facility",
-      "Spectator seating & locker rooms",
-    ],
-    parking: "Free on-site parking lot.",
+    features: ["Kings 1 and Kings 2 L1F games", "Site of the 2026 L1F final"],
+    parking: "",
   },
   {
     name: "GOALS Baltimore",
-    role: "MASL3 home arena",
+    role: "Futsal and arena games",
     address: "6159 Edmondson Ave, Catonsville, MD 21228",
     photo: "/project/football-team/photos/venue-goals-baltimore.webp",
-    features: [
-      "Full-size arena soccer field with boards",
-      "Professional lighting and sound",
-      "Food and beverage available",
-    ],
-    parking: "Street parking and nearby lot.",
+    features: ["L1F futsal games", "Salisbury Steaks home games, Jan 1 to Apr 18, 2027"],
+    parking: "",
   },
 ]
 
@@ -53,19 +41,18 @@ export default function FacilitiesPage() {
           alt="Aerial view of the court"
           className="absolute inset-0 h-full w-full object-cover opacity-25"
         />
-        <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div className="relative mx-auto max-w-[1776px] px-4 sm:px-6 lg:px-8">
           <h1 className="font-heading text-4xl font-bold tracking-tight text-white sm:text-5xl">
             Facilities
           </h1>
           <p className="mt-4 max-w-2xl text-lg text-white/80">
-            Three venues — including The Court, the USA Futsal Federation&apos;s national training
-            center, opening June 15 beside The Soccer Factory in Forest Hill.
+            We train at The Court in Forest Hill and play at Benfield Sportscenter and GOALS Baltimore.
           </p>
         </div>
       </section>
 
       <section className="bg-paper pb-24 pt-16">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div className="mx-auto max-w-[1776px] px-4 sm:px-6 lg:px-8">
           <div className="grid gap-6 md:grid-cols-3">
             {venues.map((venue) => (
               <div
@@ -94,7 +81,7 @@ export default function FacilitiesPage() {
                     ))}
                   </ul>
 
-                  <p className="mt-3 text-xs text-muted-foreground">{venue.parking}</p>
+                  {venue.parking && <p className="mt-3 text-xs text-muted-foreground">{venue.parking}</p>}
 
                   <a
                     href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(venue.address)}`}

@@ -33,7 +33,6 @@ const TEAM_FILTERS = [
   { tag: "all", label: "All Players" },
   { tag: "K1", label: "Futsal Kings 1" },
   { tag: "K2", label: "Futsal Kings 2" },
-  { tag: "MASL3", label: "MASL3" },
   { tag: "Steaks", label: "Steaks" },
 ]
 
@@ -125,21 +124,20 @@ export default function RosterPage() {
     <>
       {/* Header */}
       <section className="border-b border-border bg-paper py-16 sm:py-20">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <p className="eyebrow text-brand">The Squad</p>
+        <div className="mx-auto max-w-[1776px] px-4 sm:px-6 lg:px-8">
+          <p className="eyebrow text-brand">Roster</p>
           <h1 className="mt-3 font-heading text-4xl tracking-tight text-ink sm:text-5xl">
-            Full Roster
+            All players
           </h1>
           <p className="mt-3 max-w-2xl text-lg text-muted-foreground">
-            Every player across the Baltimore Kings program — futsal, arena, and the
-            Salisbury Steaks affiliate.
+            Kings 1, Kings 2 and the Salisbury Steaks.
           </p>
         </div>
       </section>
 
       {/* Controls + grid */}
       <section className="bg-paper py-12 sm:py-16">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div className="mx-auto max-w-[1776px] px-4 sm:px-6 lg:px-8">
           <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
             <div className="flex flex-wrap gap-2">
               {TEAM_FILTERS.map((t) => (
