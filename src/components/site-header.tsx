@@ -16,15 +16,14 @@ const fallbackNav: NavNode[] = [
     isCta: false,
     featureCard: {
       title: "Three squads, one crown",
-      blurb: "Futsal, arena soccer, and a pathway to MASL2 — find the squad that fits your game.",
+      blurb: "Two futsal teams and the Salisbury Steaks arena side.",
       href: `${BASE}/teams/futsal-kings-1`,
       imageUrl: `${BASE}/photos/futsal-kings-combined.jpg`,
     },
     children: [
       { label: "Futsal Kings 1", href: `${BASE}/teams/futsal-kings-1`, description: "Premier futsal in the Mid-Atlantic." },
       { label: "Futsal Kings 2", href: `${BASE}/teams/futsal-kings-2`, description: "Development squad, next generation." },
-      { label: "MASL3 Arena Soccer", href: `${BASE}/teams/masl3`, description: "Indoor arena soccer, pro level." },
-      { label: "Pathway to MASL2", href: `${BASE}/teams/pathway`, description: "Our roadmap to Division 2." },
+      { label: "How players move up", href: `${BASE}/teams/pathway`, description: "Kings 2 to Kings 1 to the Steaks." },
     ],
   },
   { id: "roster", label: "Roster", href: `${BASE}/roster`, isCta: false, featureCard: null, children: [] },

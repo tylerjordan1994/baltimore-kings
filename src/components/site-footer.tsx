@@ -29,7 +29,7 @@ export function SiteFooter({
             </Link>
             <h3 className="mt-4 font-heading text-lg font-bold text-ink">Baltimore Kings</h3>
             <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
-              Futsal and arena soccer in Baltimore. League 1 Futsal, MASL3 arena soccer, and a pathway to the top of American indoor soccer.
+              Futsal and arena soccer in Baltimore since 2015. 2026 League 1 Futsal champions.
             </p>
             <div className="mt-5 flex items-center gap-4">
               <a
@@ -63,9 +63,7 @@ export function SiteFooter({
             <ul className="mt-4 space-y-3">
               <li><Link href="/teams/futsal-kings-1" className="text-sm text-muted-foreground transition-colors hover:text-ink">Futsal Kings 1</Link></li>
               <li><Link href="/teams/futsal-kings-2" className="text-sm text-muted-foreground transition-colors hover:text-ink">Kings 2</Link></li>
-              <li><Link href="/teams/salisbury-steaks" className="text-sm text-muted-foreground transition-colors hover:text-ink">Salisbury Steaks (MASL2)</Link></li>
-              <li><Link href="/teams/masl3" className="text-sm text-muted-foreground transition-colors hover:text-ink">MASL3 (Kings)</Link></li>
-              <li><a href="https://www.masl3.com/" target="_blank" rel="noopener noreferrer" className="text-sm text-muted-foreground transition-colors hover:text-ink">MASL League</a></li>
+              <li><Link href="/teams/salisbury-steaks" className="text-sm text-muted-foreground transition-colors hover:text-ink">Salisbury Steaks</Link></li>
             </ul>
           </div>
 
