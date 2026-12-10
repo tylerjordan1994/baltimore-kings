@@ -15,7 +15,6 @@ import type { Data } from "@measured/puck"
 import {
   Reveal,
   Parallax,
-  CountUp,
   MagneticButton,
   TiltCard,
 } from "@/components/home-motion"
@@ -49,14 +48,6 @@ const PROGRAMS = [
     name: "Salisbury Steaks",
     photo: `${BP}/photos/player-arena.jpg`,
     copy: "The club's MASL2 side and the top of the arena pathway — drawn from across the Kings squads.",
-    feature: false,
-  },
-  {
-    href: "/teams/kings-masl3",
-    league: "Major Arena Soccer League 3",
-    name: "Kings MASL3",
-    photo: `${BP}/photos/masl3-team.jpg`,
-    copy: "The club's MASL3 arena side — fast, physical six-a-side soccer and the proving ground on the road toward MASL2.",
     feature: false,
   },
 ]
@@ -153,7 +144,7 @@ export default async function HomePage() {
           <Reveal variant="up">
             <span className="inline-flex items-center gap-2 rounded-full border border-paper/20 bg-paper/10 px-4 py-2 text-[11px] font-semibold uppercase tracking-[0.22em] text-paper backdrop-blur-md">
               <span className="h-1.5 w-1.5 rounded-full bg-accent" />
-              Est. 2012 &middot; Baltimore, MD
+              Est. 2015 &middot; Baltimore, MD
             </span>
           </Reveal>
 
@@ -166,9 +157,8 @@ export default async function HomePage() {
 
           <Reveal variant="up" delay={260}>
             <p className="mt-7 max-w-xl text-base leading-relaxed text-paper/80 sm:text-lg">
-              Year-round development through Pro-SA League 1 Futsal, plus MASL3
-              arena soccer when the lights come on. Train sharper, compete
-              higher — built in Baltimore since 2012.
+              Year-round futsal in Pro-SA League 1, with a real path up to the
+              Salisbury Steaks in MASL2. Built in Baltimore since 2015.
             </p>
           </Reveal>
 
@@ -207,8 +197,8 @@ export default async function HomePage() {
                   Join the Kings.
                 </p>
                 <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
-                  Open trials for all four squads. Outfield and goalkeepers
-                  welcome — futsal experience a bonus, not a requirement.
+                  Open trials for outfield players and goalkeepers. Futsal
+                  experience helps, but commitment matters more.
                 </p>
               </div>
 
@@ -216,7 +206,7 @@ export default async function HomePage() {
               <div className="border-t border-border pt-6 md:border-l md:border-t-0 md:pl-10 md:pt-0">
                 <ul className="space-y-2.5 text-sm text-ink">
                   {[
-                    "League 1 Futsal & MASL3 pathways",
+                    "Kings 2, Kings 1, then the Steaks",
                     "Benfield Sports & GOALS Baltimore",
                     "Year-round structured development",
                   ].map((line) => (
@@ -250,9 +240,9 @@ export default async function HomePage() {
                 className="font-heading text-2xl uppercase text-paper/25 md:text-4xl"
               >
                 League 1 Futsal{" "}
-                <span className="text-accent/50">&middot;</span> MASL3{" "}
+                <span className="text-accent/50">&middot;</span> Salisbury Steaks{" "}
                 <span className="text-accent/50">&middot;</span> Baltimore Kings{" "}
-                <span className="text-accent/50">&middot;</span> Est. 2012{" "}
+                <span className="text-accent/50">&middot;</span> Est. 2015{" "}
                 <span className="text-accent/50">&middot;</span>&nbsp;
               </span>
             ))}
@@ -267,9 +257,9 @@ export default async function HomePage() {
                 className="font-heading text-2xl uppercase text-paper/25 md:text-4xl"
               >
                 League 1 Futsal{" "}
-                <span className="text-accent/50">&middot;</span> MASL3{" "}
+                <span className="text-accent/50">&middot;</span> Salisbury Steaks{" "}
                 <span className="text-accent/50">&middot;</span> Baltimore Kings{" "}
-                <span className="text-accent/50">&middot;</span> Est. 2012{" "}
+                <span className="text-accent/50">&middot;</span> Est. 2015{" "}
                 <span className="text-accent/50">&middot;</span>&nbsp;
               </span>
             ))}
@@ -277,32 +267,44 @@ export default async function HomePage() {
         </div>
       </section>
 
-      {/* ═══════════════ 3. STATS BAND ═══════════════ */}
+      {/* ═══════════════ 3. WHAT IT TAKES ═══════════════ */}
       <section className="bg-paper py-20 sm:py-28">
         <div className="mx-auto max-w-7xl px-6 lg:px-8">
-          <Reveal variant="up">
-            <p className="text-xs font-semibold uppercase tracking-[0.25em] text-brand">
-              The Club, By the Numbers
-            </p>
-          </Reveal>
-          <div className="mt-10 grid grid-cols-2 gap-px overflow-hidden rounded-2xl border border-border bg-border lg:grid-cols-4">
-            {[
-              { value: 2012, label: "Year Founded", suffix: "" },
-              { value: 30, label: "Active Players", suffix: "+" },
-              { value: 4, label: "Squads Fielded", suffix: "" },
-              { value: 2, label: "Home Venues", suffix: "" },
-            ].map((stat, i) => (
-              <Reveal key={stat.label} variant="up" delay={i * 110}>
-                <div className="flex h-full flex-col justify-center bg-white px-6 py-9 transition-colors duration-300 hover:bg-secondary">
-                  <p className="stat-number text-5xl text-ink sm:text-6xl">
-                    <CountUp value={stat.value} suffix={stat.suffix} />
-                  </p>
-                  <p className="mt-2 text-xs uppercase tracking-widest text-muted-foreground">
-                    {stat.label}
-                  </p>
-                </div>
-              </Reveal>
-            ))}
+          <div className="grid gap-12 lg:grid-cols-[1fr_1.4fr] lg:items-start">
+            <Reveal variant="up">
+              <h2 className="max-w-md font-heading text-3xl leading-tight text-ink sm:text-5xl">
+                What it takes to wear the crown.
+              </h2>
+              <p className="mt-5 max-w-sm text-base leading-relaxed text-muted-foreground">
+                Talent gets you a tryout. Showing up keeps you on the roster.
+              </p>
+              <div className="mt-8 flex flex-wrap gap-3">
+                <Link href="/club/expectations" className="inline-flex items-center gap-2 rounded-full bg-brand px-6 py-3 text-sm font-bold uppercase tracking-wide text-paper hover:bg-brand-light">
+                  Read the expectations <ArrowRight className="h-4 w-4" />
+                </Link>
+                <Link href="/join/costs" className="inline-flex items-center rounded-full border border-ink/20 px-6 py-3 text-sm font-bold uppercase tracking-wide text-ink hover:border-accent">
+                  See the costs
+                </Link>
+              </div>
+            </Reveal>
+            <ol className="divide-y divide-border border-y border-border">
+              {[
+                { t: "Show up", d: "Training is where roster spots are earned. Attendance counts." },
+                { t: "Answer the RSVP", d: "Every session and game goes out on Heja. Reply by the deadline, in or out." },
+                { t: "Give notice", d: "Can't make it? Say so early so a teammate can take your spot." },
+                { t: "Pay your share", d: "Court time costs money. Your spot is confirmed once your share is in." },
+              ].map((item, i) => (
+                <Reveal key={item.t} variant="up" delay={i * 90}>
+                  <li className="grid grid-cols-[3.5rem_1fr] gap-4 py-6">
+                    <span className="font-heading text-4xl leading-none text-accent">{i + 1}</span>
+                    <div>
+                      <p className="font-heading text-xl text-ink">{item.t}</p>
+                      <p className="mt-1 text-sm leading-relaxed text-muted-foreground">{item.d}</p>
+                    </div>
+                  </li>
+                </Reveal>
+              ))}
+            </ol>
           </div>
         </div>
       </section>
@@ -320,14 +322,14 @@ export default async function HomePage() {
               </Reveal>
               <Reveal variant="up" delay={120}>
                 <h2 className="mt-3 max-w-xl font-heading text-3xl leading-tight text-ink sm:text-5xl">
-                  Four squads. One development pathway.
+                  Three teams. One pathway.
                 </h2>
               </Reveal>
             </div>
             <Reveal variant="up" delay={200}>
               <p className="max-w-xs text-sm leading-relaxed text-muted-foreground">
-                Every player has a route forward — from the development squad
-                to first-team futsal and arena soccer.
+                Every player has a route forward, from Kings 2 to the first
+                team and up to the Steaks in MASL2.
               </p>
             </Reveal>
           </div>
@@ -433,7 +435,7 @@ export default async function HomePage() {
                 {/* Overlapping accent stat chip */}
                 <div className="float-bob absolute -bottom-8 -right-4 rounded-2xl border border-border bg-white p-5 shadow-xl sm:-right-8">
                   <p className="stat-number font-heading text-4xl text-brand">
-                    <CountUp value={14} suffix=" yrs" />
+                    Since 2015
                   </p>
                   <p className="mt-1 text-[11px] uppercase tracking-widest text-muted-foreground">
                     Building Baltimore futsal
@@ -457,11 +459,11 @@ export default async function HomePage() {
               </Reveal>
               <Reveal variant="up" delay={210}>
                 <p className="mt-6 text-base leading-relaxed text-muted-foreground">
-                  The Baltimore Kings exist to run elite futsal programming in a
-                  city that deserves it. Founded in 2012 through Pro-SA, we
-                  field multiple teams across League 1 Futsal and MASL3 arena
-                  soccer — giving players a genuine pathway from local courts to
-                  the highest level of the indoor game.
+                  The Baltimore Kings run serious futsal in a city that
+                  deserves it. Founded in 2015, the club fields two Pro-SA
+                  League 1 Futsal sides and owns the Salisbury Steaks in MASL2,
+                  so players have a real route from local courts to the
+                  professional indoor game.
                 </p>
               </Reveal>
 
@@ -474,13 +476,13 @@ export default async function HomePage() {
                   },
                   {
                     icon: Zap,
-                    title: "MASL3",
-                    body: "Fast, physical six-a-side arena soccer.",
+                    title: "MASL2",
+                    body: "The Salisbury Steaks: the club's pro arena side.",
                   },
                   {
                     icon: Users,
                     title: "Pathway to Pro",
-                    body: "Development squad to first-team futsal, MASL3, and the road to the pro game.",
+                    body: "Kings 2 to Kings 1 to the Steaks, earned through commitment and level.",
                   },
                 ].map((f, i) => (
                   <Reveal key={f.title} variant="up" delay={300 + i * 110}>
@@ -584,7 +586,7 @@ export default async function HomePage() {
           </Reveal>
           <Reveal variant="up" delay={110}>
             <h2 className="mt-3 max-w-xl font-heading text-3xl leading-tight text-ink sm:text-5xl">
-              Three homes across the Baltimore area.
+              Where we train and play.
             </h2>
           </Reveal>
 
@@ -598,7 +600,7 @@ export default async function HomePage() {
               },
               {
                 photo: `${BP}/photos/venue-goals-baltimore.webp`,
-                tag: "Home Arena — MASL3",
+                tag: "Home Court — Futsal",
                 name: "GOALS Baltimore",
                 addr: "6159 Edmondson Ave, Catonsville, MD 21228",
               },
@@ -826,8 +828,8 @@ export default async function HomePage() {
           </Reveal>
           <Reveal variant="up" delay={260}>
             <p className="mx-auto mt-6 max-w-lg text-base leading-relaxed text-paper/70">
-              Trials are open for all three squads. Bring your touch — we&apos;ll
-              build the rest.
+              Trials are open now. Bring your touch and your commitment;
+              we&apos;ll build the rest.
             </p>
           </Reveal>
           <Reveal variant="up" delay={380}>
