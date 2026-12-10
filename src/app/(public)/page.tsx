@@ -331,10 +331,10 @@ export default async function HomePage() {
             <Reveal variant="left">
               <div className="relative">
                 <Parallax
-                  src={`${BP}/photos/kenny.png`}
-                  alt="Baltimore Kings player crouched in green neon light"
-                  strength={50}
-                  className="aspect-[4/5] w-full rounded-[28px]"
+                  src={`${BP}/photos/kings-champions-2026.jpg`}
+                  alt="Baltimore Kings with the 2026 League 1 Futsal title"
+                  strength={30}
+                  className="aspect-[4/3] w-full rounded-[28px]"
                 />
                 </div>
             </Reveal>
